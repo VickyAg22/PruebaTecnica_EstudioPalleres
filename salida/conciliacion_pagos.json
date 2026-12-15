@@ -1,0 +1,3438 @@
+{
+  "pendiente_al_corte": "106844848.55",
+  "pendiente_final": "10007682.62",
+  "deudas": [
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "PAPELERA DEL SUR S.A.",
+      "cuit": "30539970005",
+      "tipo": "FA",
+      "numero": "0001-00019072",
+      "fecha": "2026-10-06",
+      "moneda": "ARS",
+      "total": "1315183.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-16",
+          "medio": "PAGO",
+          "importe": "1315183.00",
+          "detalle": "TRANSF. ENVIADA A PAPELERA DEL SUR SA",
+          "fila_banco": 836
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "TRANSPORTES DEL LITORAL S.A.",
+      "cuit": "30648006923",
+      "tipo": "FA",
+      "numero": "0001-00013120",
+      "fecha": "2026-10-06",
+      "moneda": "ARS",
+      "total": "883180.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-09",
+          "medio": "PAGO",
+          "importe": "883180.00",
+          "detalle": "TRANSF. ENVIADA A TRANSPORTES DEL LITORA",
+          "fila_banco": 373
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "GRÁFICA MODERNA S.A.",
+      "cuit": "30619667206",
+      "tipo": "FA",
+      "numero": "0003-00023747",
+      "fecha": "2026-10-06",
+      "moneda": "ARS",
+      "total": "1405577.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-16",
+          "medio": "PAGO",
+          "importe": "1405577.00",
+          "detalle": "PAGO PROVEEDORES GRAFICA.MODERNA.PAGOS",
+          "fila_banco": 829
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "ENVASES LITORAL S.A.",
+      "cuit": "30650879120",
+      "tipo": "FA",
+      "numero": "0002-00003414",
+      "fecha": "2026-10-12",
+      "moneda": "ARS",
+      "total": "1752314.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-19",
+          "medio": "PAGO",
+          "importe": "1752314.00",
+          "detalle": "TRF INMEDIATA CUIT 30650879120",
+          "fila_banco": 1028
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "CLIMATIZACIÓN INTEGRAL S.R.L.",
+      "cuit": "30584393795",
+      "tipo": "FA",
+      "numero": "0002-00023209",
+      "fecha": "2026-10-12",
+      "moneda": "ARS",
+      "total": "775894.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-12",
+          "medio": "PAGO",
+          "importe": "775894.00",
+          "detalle": "TRANSF. ENVIADA A CLIMATIZACION INTEGRAL",
+          "fila_banco": 651
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "ALQUILERES INDUSTRIALES OESTE S.A.",
+      "cuit": "30547274289",
+      "tipo": "FA",
+      "numero": "0002-00012635",
+      "fecha": "2026-10-13",
+      "moneda": "ARS",
+      "total": "914906.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-05",
+          "medio": "PAGO",
+          "importe": "914906.00",
+          "detalle": "TRANSF. ENVIADA A ALQUILERES IND. OESTE ",
+          "fila_banco": 280
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "MADERERA SAN JORGE S.R.L.",
+      "cuit": "30727965105",
+      "tipo": "FA",
+      "numero": "0003-00015946",
+      "fecha": "2026-10-13",
+      "moneda": "ARS",
+      "total": "3460897.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-20",
+          "medio": "PAGO",
+          "importe": "3460897.00",
+          "detalle": "TRANSF. ENVIADA A MADERERA SAN JORGE",
+          "fila_banco": 1128
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "INSUMOS AGRO PAMPA S.A.",
+      "cuit": "30717163671",
+      "tipo": "FA",
+      "numero": "0002-00020951",
+      "fecha": "2026-10-13",
+      "moneda": "ARS",
+      "total": "3402741.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-11",
+          "medio": "PAGO",
+          "importe": "3402741.00",
+          "detalle": "TRANSF. ENVIADA A INSUMOS AGRO PAMPA S.A",
+          "fila_banco": 535
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "INSUMOS AGRO PAMPA S.A.",
+      "cuit": "30717163671",
+      "tipo": "FA",
+      "numero": "0002-00015452",
+      "fecha": "2026-10-14",
+      "moneda": "ARS",
+      "total": "608307.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-17",
+          "medio": "PAGO",
+          "importe": "608307.00",
+          "detalle": "TRANSF. ENVIADA A INSUMOS AGRO PAMPA S.A",
+          "fila_banco": 887
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "QUÍMICA DEL PLATA S.R.L.",
+      "cuit": "30596381821",
+      "tipo": "FA",
+      "numero": "0003-00017894",
+      "fecha": "2026-10-14",
+      "moneda": "ARS",
+      "total": "1652447.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-09",
+          "medio": "PAGO",
+          "importe": "1652447.00",
+          "detalle": "PAGO PROVEEDORES QUIMICA.PLATA.PAGOS",
+          "fila_banco": 458
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "MADERERA SAN JORGE S.R.L.",
+      "cuit": "30727965105",
+      "tipo": "FA",
+      "numero": "0002-00004411",
+      "fecha": "2026-10-14",
+      "moneda": "ARS",
+      "total": "2456293.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-04",
+          "medio": "NOTA DE CREDITO",
+          "importe": "142004.39",
+          "detalle": "NC A 0001-00003301",
+          "fila_banco": null
+        },
+        {
+          "fecha": "2026-11-10",
+          "medio": "PAGO",
+          "importe": "2314288.61",
+          "detalle": "PAGO PROVEEDORES MADERERA.SAN.COBROS",
+          "fila_banco": 525
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "PLÁSTICOS AVELLANEDA S.A.",
+      "cuit": "30680544564",
+      "tipo": "FA",
+      "numero": "0001-00007840",
+      "fecha": "2026-10-14",
+      "moneda": "ARS",
+      "total": "4071254.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-09",
+          "medio": "PAGO",
+          "importe": "4071254.00",
+          "detalle": "TRANSF. ENVIADA A PLASTICOS AVELLANEDA S",
+          "fila_banco": 441
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "SEGURIDAD INTEGRAL S.A.",
+      "cuit": "30752002499",
+      "tipo": "FA",
+      "numero": "0001-00011535",
+      "fecha": "2026-10-14",
+      "moneda": "ARS",
+      "total": "2664988.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [],
+      "saldo_corte": "2664988.00",
+      "saldo_final": "2664988.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "TRANSPORTES ANDINOS S.A.",
+      "cuit": "30773388997",
+      "tipo": "FA",
+      "numero": "0002-00004561",
+      "fecha": "2026-10-16",
+      "moneda": "ARS",
+      "total": "4193314.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-09",
+          "medio": "PAGO",
+          "importe": "4193314.00",
+          "detalle": "TRF INMEDIATA CUIT 30773388997",
+          "fila_banco": 377
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "IMPRENTA GRÁFICA NORTE S.R.L.",
+      "cuit": "30701672429",
+      "tipo": "FA",
+      "numero": "0001-00017536",
+      "fecha": "2026-10-16",
+      "moneda": "ARS",
+      "total": "3638335.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-13",
+          "medio": "PAGO",
+          "importe": "3638335.00",
+          "detalle": "PAGO PROVEEDORES IMPRENTA.GRAFICA.MP",
+          "fila_banco": 736
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "SEGURIDAD INTEGRAL S.A.",
+      "cuit": "30752002499",
+      "tipo": "FA",
+      "numero": "0002-00016065",
+      "fecha": "2026-10-19",
+      "moneda": "ARS",
+      "total": "2983517.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [],
+      "saldo_corte": "2983517.00",
+      "saldo_final": "2983517.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "INSUMOS AGRO PAMPA S.A.",
+      "cuit": "30717163671",
+      "tipo": "FA",
+      "numero": "0001-00001796",
+      "fecha": "2026-10-19",
+      "moneda": "ARS",
+      "total": "264540.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-09",
+          "medio": "PAGO",
+          "importe": "264540.00",
+          "detalle": "TRANSF. ENVIADA A INSUMOS AGRO PAMPA S.A",
+          "fila_banco": 432
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "FERRETERÍA INDUSTRIAL ROSARIO S.A.",
+      "cuit": "30686750216",
+      "tipo": "FA",
+      "numero": "0001-00004500",
+      "fecha": "2026-10-19",
+      "moneda": "ARS",
+      "total": "1490682.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-03",
+          "medio": "PAGO",
+          "importe": "1490682.00",
+          "detalle": "TRF INMEDIATA CUIT 30686750216",
+          "fila_banco": 139
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "QUÍMICA DEL PLATA S.R.L.",
+      "cuit": "30596381821",
+      "tipo": "FA",
+      "numero": "0003-00020703",
+      "fecha": "2026-10-19",
+      "moneda": "ARS",
+      "total": "999329.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-09",
+          "medio": "PAGO",
+          "importe": "999329.00",
+          "detalle": "PAGO PROVEEDORES QUIMICA.PLATA.PAGOS",
+          "fila_banco": 458
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "IMPRENTA GRÁFICA NORTE S.R.L.",
+      "cuit": "30701672429",
+      "tipo": "FA",
+      "numero": "0003-00001890",
+      "fecha": "2026-10-20",
+      "moneda": "ARS",
+      "total": "1805083.20",
+      "tc": "1",
+      "neto": null,
+      "nota": "Tenía $1.203.388,80 pagados a cuenta",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-16",
+          "medio": "PAGO",
+          "importe": "1805083.20",
+          "detalle": "TRANSF. ENVIADA A IMPRENTA GRAFICA NORTE",
+          "fila_banco": 803
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "CLIMATIZACIÓN INTEGRAL S.R.L.",
+      "cuit": "30584393795",
+      "tipo": "FA",
+      "numero": "0003-00007323",
+      "fecha": "2026-10-20",
+      "moneda": "ARS",
+      "total": "1144873.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [],
+      "saldo_corte": "1144873.00",
+      "saldo_final": "1144873.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "TRANSPORTES ANDINOS S.A.",
+      "cuit": "30773388997",
+      "tipo": "FA",
+      "numero": "0003-00013025",
+      "fecha": "2026-10-20",
+      "moneda": "ARS",
+      "total": "764614.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-20",
+          "medio": "PAGO",
+          "importe": "764614.00",
+          "detalle": "TRF INMEDIATA CUIT 30773388997",
+          "fila_banco": 1112
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "COMBUSTIBLES DEL CENTRO S.A.",
+      "cuit": "30750305968",
+      "tipo": "FA",
+      "numero": "0002-00023334",
+      "fecha": "2026-10-22",
+      "moneda": "ARS",
+      "total": "3540365.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-06",
+          "medio": "PAGO",
+          "importe": "3540365.00",
+          "detalle": "TRANSF. ENVIADA A COMBUSTIBLES DEL CENTR",
+          "fila_banco": 335
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "TRANSPORTES ANDINOS S.A.",
+      "cuit": "30773388997",
+      "tipo": "FA",
+      "numero": "0002-00002772",
+      "fecha": "2026-10-22",
+      "moneda": "ARS",
+      "total": "1347333.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-11",
+          "medio": "PAGO",
+          "importe": "1347333.00",
+          "detalle": "DEB. TRANSF TRANSPORTES ANDINO OP-9639",
+          "fila_banco": 561
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "LOGÍSTICA RÁPIDA S.R.L.",
+      "cuit": "30668616308",
+      "tipo": "FA",
+      "numero": "0001-00005015",
+      "fecha": "2026-10-26",
+      "moneda": "ARS",
+      "total": "872857.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-20",
+          "medio": "PAGO",
+          "importe": "872857.00",
+          "detalle": "TRF INMEDIATA CUIT 30668616308",
+          "fila_banco": 1118
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "LOGÍSTICA RÁPIDA S.R.L.",
+      "cuit": "30668616308",
+      "tipo": "FA",
+      "numero": "0002-00008752",
+      "fecha": "2026-10-26",
+      "moneda": "ARS",
+      "total": "1606327.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-16",
+          "medio": "PAGO",
+          "importe": "1606327.00",
+          "detalle": "DEB. TRANSF LOGISTICA RAPIDA S OP-4005",
+          "fila_banco": 785
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "FERRETERÍA INDUSTRIAL ROSARIO S.A.",
+      "cuit": "30686750216",
+      "tipo": "FA",
+      "numero": "0002-00017102",
+      "fecha": "2026-10-27",
+      "moneda": "ARS",
+      "total": "4136620.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-10",
+          "medio": "PAGO",
+          "importe": "4136620.00",
+          "detalle": "TRANSF. ENVIADA A FERRETERIA IND. ROSARI",
+          "fila_banco": 515
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "DISTRIBUIDORA ELÉCTRICA NORTE S.A.",
+      "cuit": "30530086578",
+      "tipo": "FA",
+      "numero": "0001-00010555",
+      "fecha": "2026-10-27",
+      "moneda": "ARS",
+      "total": "2717524.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-16",
+          "medio": "PAGO",
+          "importe": "1358762.00",
+          "detalle": "DEB. TRANSF DISTRIB. ELECTRICA OP-7513",
+          "fila_banco": 783
+        }
+      ],
+      "saldo_corte": "1358762.00",
+      "saldo_final": "1358762.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "PAPELERA DEL SUR S.A.",
+      "cuit": "30539970005",
+      "tipo": "FA",
+      "numero": "0001-00007917",
+      "fecha": "2026-10-27",
+      "moneda": "ARS",
+      "total": "645013.50",
+      "tc": "1",
+      "neto": null,
+      "nota": "Tenía $645.013,50 pagados a cuenta",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-06",
+          "medio": "PAGO",
+          "importe": "645013.50",
+          "detalle": "PAGO PROVEEDORES PAPELERA.SUR.MP",
+          "fila_banco": 327
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "ENVASES LITORAL S.A.",
+      "cuit": "30650879120",
+      "tipo": "FA",
+      "numero": "0002-00010074",
+      "fecha": "2026-10-27",
+      "moneda": "ARS",
+      "total": "2951275.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-17",
+          "medio": "PAGO",
+          "importe": "2951275.00",
+          "detalle": "TRANSF. ENVIADA A ENVASES LITORAL SA",
+          "fila_banco": 879
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "GRÁFICA MODERNA S.A.",
+      "cuit": "30619667206",
+      "tipo": "FA",
+      "numero": "0002-00006695",
+      "fecha": "2026-10-28",
+      "moneda": "ARS",
+      "total": "4335296.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-09",
+          "medio": "PAGO",
+          "importe": "4335296.00",
+          "detalle": "TRANSF. ENVIADA A GRAFICA MODERNA",
+          "fila_banco": 425
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "OCTUBRE",
+      "proveedor": "TRANSPORTES DEL LITORAL S.A.",
+      "cuit": "30648006923",
+      "tipo": "FA",
+      "numero": "0001-00017196",
+      "fecha": "2026-10-28",
+      "moneda": "ARS",
+      "total": "931669.00",
+      "tc": "1",
+      "neto": null,
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-11",
+          "medio": "PAGO",
+          "importe": "931669.00",
+          "detalle": "TRANSF. ENVIADA A TRANSPORTES DEL LITORA",
+          "fila_banco": 540
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "MANTENIMIENTO EDILICIO SUR S.R.L.",
+      "cuit": "30713982471",
+      "tipo": "FA",
+      "numero": "0005-00001719",
+      "fecha": "2026-10-28",
+      "moneda": "ARS",
+      "total": "605629.16",
+      "tc": "1",
+      "neto": "500519.97",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-30",
+          "medio": "PAGO",
+          "importe": "605629.16",
+          "detalle": "TRANSF. ENVIADA A MANT. EDILICIO SUR",
+          "fila_banco": 1509
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "QUÍMICA DEL PLATA S.R.L.",
+      "cuit": "30596381821",
+      "tipo": "FA",
+      "numero": "0001-00006312",
+      "fecha": "2026-11-02",
+      "moneda": "ARS",
+      "total": "2402249.35",
+      "tc": "1",
+      "neto": "1985330.04",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-09",
+          "medio": "PAGO",
+          "importe": "1441349.61",
+          "detalle": "PAGO PROVEEDORES QUIMICA.PLATA.PAGOS",
+          "fila_banco": 428
+        },
+        {
+          "fecha": "2026-11-30",
+          "medio": "PAGO",
+          "importe": "960899.74",
+          "detalle": "TRANSF. ENVIADA A QUIMICA DEL PLATA",
+          "fila_banco": 1481
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "PAPELERA DEL SUR S.A.",
+      "cuit": "30539970005",
+      "tipo": "FA",
+      "numero": "0004-00016291",
+      "fecha": "2026-11-02",
+      "moneda": "ARS",
+      "total": "743213.56",
+      "tc": "1",
+      "neto": "614226.08",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-16",
+          "medio": "PAGO",
+          "importe": "743213.56",
+          "detalle": "TRF INMEDIATA CUIT 30539970005",
+          "fila_banco": 808
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "TRANSPORTES ANDINOS S.A.",
+      "cuit": "30773388997",
+      "tipo": "FA",
+      "numero": "0002-00017671",
+      "fecha": "2026-11-03",
+      "moneda": "ARS",
+      "total": "19141355.78",
+      "tc": "1",
+      "neto": "15819302.29",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-01",
+          "medio": "PAGO",
+          "importe": "19141355.78",
+          "detalle": "DEB. TRANSF TRANSPORTES ANDINO OP-1351",
+          "fila_banco": 1537
+        }
+      ],
+      "saldo_corte": "19141355.78",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "PAPELERA DEL SUR S.A.",
+      "cuit": "30539970005",
+      "tipo": "FA",
+      "numero": "0004-00001505",
+      "fecha": "2026-11-03",
+      "moneda": "ARS",
+      "total": "1355959.87",
+      "tc": "1",
+      "neto": "1120627.99",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-16",
+          "medio": "PAGO",
+          "importe": "1355959.87",
+          "detalle": "TRF INMEDIATA CUIT 30539970005",
+          "fila_banco": 808
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "PLÁSTICOS AVELLANEDA S.A.",
+      "cuit": "30680544564",
+      "tipo": "FA",
+      "numero": "0004-00016821",
+      "fecha": "2026-11-03",
+      "moneda": "ARS",
+      "total": "885693.49",
+      "tc": "1",
+      "neto": "731978.09",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-04",
+          "medio": "PAGO",
+          "importe": "885693.49",
+          "detalle": "PAGO PROVEEDORES PLASTICOS.AVELLANEDA.CTA",
+          "fila_banco": 1780
+        }
+      ],
+      "saldo_corte": "885693.49",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "MADERERA SAN JORGE S.R.L.",
+      "cuit": "30727965105",
+      "tipo": "NC A",
+      "numero": "0001-00003301",
+      "fecha": "2026-11-04",
+      "moneda": "ARS",
+      "total": "-142004.39",
+      "tc": "1",
+      "neto": "117359.00",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-04",
+          "medio": "NOTA DE CREDITO",
+          "importe": "-142004.39",
+          "detalle": "Aplicada a FA 0002-00004411",
+          "fila_banco": null
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "FERRETERÍA INDUSTRIAL ROSARIO S.A.",
+      "cuit": "30686750216",
+      "tipo": "FA",
+      "numero": "0001-00013556",
+      "fecha": "2026-11-04",
+      "moneda": "ARS",
+      "total": "1411984.85",
+      "tc": "1",
+      "neto": "1166929.63",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "RETENCION",
+          "importe": "23338.59",
+          "detalle": "GANANCIAS RG 830, cert. 06207-00005670",
+          "fila_banco": null
+        },
+        {
+          "fecha": "2026-11-24",
+          "medio": "RETENCION",
+          "importe": "17503.94",
+          "detalle": "IIBB BS AS, cert. 02960-00057128",
+          "fila_banco": null
+        },
+        {
+          "fecha": "2026-11-24",
+          "medio": "PAGO",
+          "importe": "1371142.32",
+          "detalle": "TRF INMEDIATA CUIT 30686750216",
+          "fila_banco": 1171
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "COMBUSTIBLES DEL CENTRO S.A.",
+      "cuit": "30750305968",
+      "tipo": "FA",
+      "numero": "0002-00022007",
+      "fecha": "2026-11-04",
+      "moneda": "ARS",
+      "total": "1851338.64",
+      "tc": "1",
+      "neto": "1457746.96",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "RETENCION",
+          "importe": "29154.94",
+          "detalle": "GANANCIAS RG 830, cert. 00726-00033125",
+          "fila_banco": null
+        },
+        {
+          "fecha": "2026-11-24",
+          "medio": "RETENCION",
+          "importe": "21866.20",
+          "detalle": "IIBB BS AS, cert. 09795-00087610",
+          "fila_banco": null
+        },
+        {
+          "fecha": "2026-11-24",
+          "medio": "PAGO",
+          "importe": "1800317.50",
+          "detalle": "DEB. TRANSF COMBUSTIBLES DEL C OP-2738",
+          "fila_banco": 1186
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "SERVICIOS INFORMÁTICOS PATAGONIA S.A.",
+      "cuit": "30784472555",
+      "tipo": "FA",
+      "numero": "0003-00003761",
+      "fecha": "2026-11-04",
+      "moneda": "ARS",
+      "total": "2089167.80",
+      "tc": "1",
+      "neto": "1726584.96",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-30",
+          "medio": "PAGO",
+          "importe": "2089167.80",
+          "detalle": "PAGO PROVEEDORES SERVICIOS.INFORMATICOS.COBROS",
+          "fila_banco": 1445
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "TEXTIL SUDAMERICANA S.A.",
+      "cuit": "30570539696",
+      "tipo": "FA",
+      "numero": "0003-00004072",
+      "fecha": "2026-11-04",
+      "moneda": "ARS",
+      "total": "1967092.29",
+      "tc": "1",
+      "neto": "1625696.09",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-16",
+          "medio": "PAGO",
+          "importe": "1967092.29",
+          "detalle": "TRANSF. ENVIADA A TEXTIL SUDAMERICANA SA",
+          "fila_banco": 841
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "CLIMATIZACIÓN INTEGRAL S.R.L.",
+      "cuit": "30584393795",
+      "tipo": "FA",
+      "numero": "0005-00004644",
+      "fecha": "2026-11-04",
+      "moneda": "ARS",
+      "total": "634821.65",
+      "tc": "1",
+      "neto": "524645.99",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "PAGO",
+          "importe": "634821.65",
+          "detalle": "TRF INMEDIATA CUIT 30584393795",
+          "fila_banco": 1167
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "TRANSPORTES DEL LITORAL S.A.",
+      "cuit": "30648006923",
+      "tipo": "FA",
+      "numero": "0001-00001328",
+      "fecha": "2026-11-05",
+      "moneda": "ARS",
+      "total": "308975.90",
+      "tc": "1",
+      "neto": "255351.98",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-09",
+          "medio": "PAGO",
+          "importe": "308975.90",
+          "detalle": "TRF INMEDIATA CUIT 30648006923",
+          "fila_banco": 1912
+        }
+      ],
+      "saldo_corte": "308975.90",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "COMBUSTIBLES DEL CENTRO S.A.",
+      "cuit": "30750305968",
+      "tipo": "FA",
+      "numero": "0001-00012396",
+      "fecha": "2026-11-05",
+      "moneda": "ARS",
+      "total": "881059.16",
+      "tc": "1",
+      "neto": "728148.07",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-07",
+          "medio": "PAGO",
+          "importe": "881059.16",
+          "detalle": "DEB. TRANSF COMBUSTIBLES DEL C OP-1661",
+          "fila_banco": 1865
+        }
+      ],
+      "saldo_corte": "881059.16",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "INSUMOS AGRO PAMPA S.A.",
+      "cuit": "30717163671",
+      "tipo": "FA",
+      "numero": "0001-00015785",
+      "fecha": "2026-11-05",
+      "moneda": "ARS",
+      "total": "1917992.75",
+      "tc": "1",
+      "neto": "1735740.04",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-04",
+          "medio": "PAGO",
+          "importe": "1917992.75",
+          "detalle": "CHEQUE CLEARING N° 67980746",
+          "fila_banco": 1805
+        }
+      ],
+      "saldo_corte": "1917992.75",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "QUÍMICA DEL PLATA S.R.L.",
+      "cuit": "30596381821",
+      "tipo": "FB",
+      "numero": "0004-00007535",
+      "fecha": "2026-11-05",
+      "moneda": "ARS",
+      "total": "951263.02",
+      "tc": "1",
+      "neto": "0",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-01",
+          "medio": "PAGO",
+          "importe": "951263.02",
+          "detalle": "TRANSF. ENVIADA A QUIMICA DEL PLATA",
+          "fila_banco": 1569
+        }
+      ],
+      "saldo_corte": "951263.02",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "PAPELERA DEL SUR S.A.",
+      "cuit": "30539970005",
+      "tipo": "FA",
+      "numero": "0004-00010564",
+      "fecha": "2026-11-05",
+      "moneda": "ARS",
+      "total": "4114774.30",
+      "tc": "1",
+      "neto": "3400639.92",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-16",
+          "medio": "PAGO",
+          "importe": "4114774.30",
+          "detalle": "TRF INMEDIATA CUIT 30539970005",
+          "fila_banco": 808
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "SERVICIOS INFORMÁTICOS PATAGONIA S.A.",
+      "cuit": "30784472555",
+      "tipo": "FA",
+      "numero": "0004-00013643",
+      "fecha": "2026-11-05",
+      "moneda": "ARS",
+      "total": "510557.08",
+      "tc": "1",
+      "neto": "421948.00",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-19",
+          "medio": "PAGO",
+          "importe": "510557.08",
+          "detalle": "PAGO PROVEEDORES SERVICIOS.INFORMATICOS.COBROS",
+          "fila_banco": 1045
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "ENVASES LITORAL S.A.",
+      "cuit": "30650879120",
+      "tipo": "FA",
+      "numero": "0004-00022557",
+      "fecha": "2026-11-05",
+      "moneda": "ARS",
+      "total": "1792037.91",
+      "tc": "1",
+      "neto": "1481023.07",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-18",
+          "medio": "NOTA DE CREDITO",
+          "importe": "537611.37",
+          "detalle": "NC A 0004-00010418",
+          "fila_banco": null
+        },
+        {
+          "fecha": "2026-11-17",
+          "medio": "PAGO",
+          "importe": "1792037.91",
+          "detalle": "DEB. TRANSF ENVASES LITORAL SA OP-6660",
+          "fila_banco": 891
+        }
+      ],
+      "saldo_corte": "-537611.37",
+      "saldo_final": "-537611.37"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "FERRARO MARTÍN ALEJANDRO",
+      "cuit": "20641672681",
+      "tipo": "FC",
+      "numero": "0001-00016428",
+      "fecha": "2026-11-06",
+      "moneda": "ARS",
+      "total": "516463.00",
+      "tc": "1",
+      "neto": "0",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-30",
+          "medio": "PAGO",
+          "importe": "516463.00",
+          "detalle": "TRF INMEDIATA CUIT 20641672681",
+          "fila_banco": 1448
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "DISTRIBUIDORA ELÉCTRICA NORTE S.A.",
+      "cuit": "30530086578",
+      "tipo": "FA",
+      "numero": "0003-00015563",
+      "fecha": "2026-11-06",
+      "moneda": "ARS",
+      "total": "1878460.85",
+      "tc": "1",
+      "neto": "1552446.98",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-16",
+          "medio": "PAGO",
+          "importe": "1878460.85",
+          "detalle": "CHEQUE CLEARING N° 86123753",
+          "fila_banco": 795
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "TEXTIL SUDAMERICANA S.A.",
+      "cuit": "30570539696",
+      "tipo": "FA",
+      "numero": "0005-00001967",
+      "fecha": "2026-11-06",
+      "moneda": "ARS",
+      "total": "2359066.81",
+      "tc": "1",
+      "neto": "1949641.99",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "PAGO",
+          "importe": "2359066.81",
+          "detalle": "TRANSF. ENVIADA A TEXTIL SUDAMERICANA SA",
+          "fila_banco": 1175
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "IMPRENTA GRÁFICA NORTE S.R.L.",
+      "cuit": "30701672429",
+      "tipo": "FA",
+      "numero": "0005-00023693",
+      "fecha": "2026-11-06",
+      "moneda": "ARS",
+      "total": "747697.83",
+      "tc": "1",
+      "neto": "617932.09",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-11",
+          "medio": "PAGO",
+          "importe": "747697.83",
+          "detalle": "TRF INMEDIATA CUIT 30701672429",
+          "fila_banco": 2090
+        }
+      ],
+      "saldo_corte": "747697.83",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "NUBESOFT S.A.",
+      "cuit": "30796661373",
+      "tipo": "FA",
+      "numero": "0005-00009799",
+      "fecha": "2026-11-08",
+      "moneda": "USD",
+      "total": "1785.96",
+      "tc": "1406.25",
+      "neto": "1476.00",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-16",
+          "medio": "PAGO",
+          "importe": "1785.96",
+          "detalle": "TRANSF. EXTERIOR/LOCAL USD NUBESOFT S.A.",
+          "fila_banco": 8
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "CLIMATIZACIÓN INTEGRAL S.R.L.",
+      "cuit": "30584393795",
+      "tipo": "FA",
+      "numero": "0002-00020644",
+      "fecha": "2026-11-09",
+      "moneda": "ARS",
+      "total": "1212442.93",
+      "tc": "1",
+      "neto": "1002018.95",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-27",
+          "medio": "RETENCION",
+          "importe": "20040.38",
+          "detalle": "GANANCIAS RG 830, cert. 05287-00095148",
+          "fila_banco": null
+        },
+        {
+          "fecha": "2026-11-27",
+          "medio": "RETENCION",
+          "importe": "15030.28",
+          "detalle": "IIBB BS AS, cert. 07029-00042667",
+          "fila_banco": null
+        },
+        {
+          "fecha": "2026-11-27",
+          "medio": "PAGO",
+          "importe": "1177372.27",
+          "detalle": "TRANSF. ENVIADA A CLIMATIZACION INTEGRAL",
+          "fila_banco": 1373
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "NUBESOFT S.A.",
+      "cuit": "30796661373",
+      "tipo": "FA",
+      "numero": "0005-00018283",
+      "fecha": "2026-11-09",
+      "moneda": "USD",
+      "total": "1461.68",
+      "tc": "1449.029999726342291062339226",
+      "neto": "1208.00",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-16",
+          "medio": "PAGO",
+          "importe": "1461.68",
+          "detalle": "TRANSF. EXTERIOR/LOCAL USD NUBESOFT S.A.",
+          "fila_banco": 10
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "LOGÍSTICA RÁPIDA S.R.L.",
+      "cuit": "30668616308",
+      "tipo": "FA",
+      "numero": "0004-00006998",
+      "fecha": "2026-11-10",
+      "moneda": "ARS",
+      "total": "750828.09",
+      "tc": "1",
+      "neto": "620519.08",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-16",
+          "medio": "NOTA DE CREDITO",
+          "importe": "134718.68",
+          "detalle": "NC A 0004-00022251",
+          "fila_banco": null
+        },
+        {
+          "fecha": "2026-11-24",
+          "medio": "PAGO",
+          "importe": "616109.41",
+          "detalle": "DEB. TRANSF LOGISTICA RAPIDA S OP-8062",
+          "fila_banco": 1147
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "SEGURIDAD INTEGRAL S.A.",
+      "cuit": "30752002499",
+      "tipo": "FA",
+      "numero": "0005-00023516",
+      "fecha": "2026-11-10",
+      "moneda": "ARS",
+      "total": "1376775.51",
+      "tc": "1",
+      "neto": "1137831.00",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-11",
+          "medio": "PAGO",
+          "importe": "1376775.51",
+          "detalle": "TRF INMEDIATA CUIT 30752002499",
+          "fila_banco": 2058
+        }
+      ],
+      "saldo_corte": "1376775.51",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "LABORATORIO DE CALIDAD AUSTRAL S.A.",
+      "cuit": "30603682760",
+      "tipo": "FA",
+      "numero": "0002-00015979",
+      "fecha": "2026-11-11",
+      "moneda": "ARS",
+      "total": "1452153.62",
+      "tc": "1",
+      "neto": "1200126.96",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-30",
+          "medio": "PAGO",
+          "importe": "1452153.62",
+          "detalle": "TRANSF. ENVIADA A LABORATORIO CALIDAD AU",
+          "fila_banco": 1443
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "PLÁSTICOS AVELLANEDA S.A.",
+      "cuit": "30680544564",
+      "tipo": "FA",
+      "numero": "0003-00023089",
+      "fecha": "2026-11-11",
+      "moneda": "ARS",
+      "total": "2833251.30",
+      "tc": "1",
+      "neto": "2341530.00",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-09",
+          "medio": "PAGO",
+          "importe": "2833251.00",
+          "detalle": "PAGO PROVEEDORES PLASTICOS.AVELLANEDA.CTA",
+          "fila_banco": 1961
+        },
+        {
+          "fecha": "2026-12-09",
+          "medio": "REDONDEO",
+          "importe": "0.30",
+          "detalle": "Diferencia de redondeo en el pago",
+          "fila_banco": null
+        }
+      ],
+      "saldo_corte": "2833251.30",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "TRANSPORTES ANDINOS S.A.",
+      "cuit": "30773388997",
+      "tipo": "FA",
+      "numero": "0005-00011285",
+      "fecha": "2026-11-11",
+      "moneda": "ARS",
+      "total": "937971.37",
+      "tc": "1",
+      "neto": "775182.95",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "PAGO",
+          "importe": "937971.37",
+          "detalle": "TRANSF. ENVIADA A TRANSPORTES ANDINOS S.",
+          "fila_banco": 1158
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "CATERING OESTE S.R.L.",
+      "cuit": "30500850559",
+      "tipo": "FA",
+      "numero": "0005-00005345",
+      "fecha": "2026-11-12",
+      "moneda": "ARS",
+      "total": "845994.75",
+      "tc": "1",
+      "neto": "699169.20",
+      "nota": "",
+      "cancelaciones": [],
+      "saldo_corte": "845994.75",
+      "saldo_final": "845994.75"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "SERVICIOS INFORMÁTICOS PATAGONIA S.A.",
+      "cuit": "30784472555",
+      "tipo": "FA",
+      "numero": "0001-00008951",
+      "fecha": "2026-11-13",
+      "moneda": "ARS",
+      "total": "1062920.91",
+      "tc": "1",
+      "neto": "878447.03",
+      "nota": "El comprobante dice $1.063.020,91, mal sumado",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-07",
+          "medio": "PAGO",
+          "importe": "1062920.91",
+          "detalle": "DEB. TRANSF SERV. INFORMATICOS OP-9890",
+          "fila_banco": 1891
+        }
+      ],
+      "saldo_corte": "1062920.91",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "ALQUILERES INDUSTRIALES OESTE S.A.",
+      "cuit": "30547274289",
+      "tipo": "FA",
+      "numero": "0003-00021242",
+      "fecha": "2026-11-13",
+      "moneda": "ARS",
+      "total": "560046.06",
+      "tc": "1",
+      "neto": "462847.98",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-09",
+          "medio": "PAGO",
+          "importe": "560046.06",
+          "detalle": "PAGO PROVEEDORES ALQUILERES.INDUSTRIALES.MP",
+          "fila_banco": 1898
+        }
+      ],
+      "saldo_corte": "560046.06",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "TRANSPORTES ANDINOS S.A.",
+      "cuit": "30773388997",
+      "tipo": "FA",
+      "numero": "0004-00006079",
+      "fecha": "2026-11-13",
+      "moneda": "ARS",
+      "total": "1028381.29",
+      "tc": "1",
+      "neto": "849901.89",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "PAGO",
+          "importe": "1028381.29",
+          "detalle": "TRANSF. ENVIADA A TRANSPORTES ANDINOS S.",
+          "fila_banco": 1158
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "GRÁFICA MODERNA S.A.",
+      "cuit": "30619667206",
+      "tipo": "FA",
+      "numero": "0004-00012335",
+      "fecha": "2026-11-13",
+      "moneda": "ARS",
+      "total": "1547224.63",
+      "tc": "1",
+      "neto": "1278698.04",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-27",
+          "medio": "NOTA DE CREDITO",
+          "importe": "1547224.63",
+          "detalle": "NC A 0001-00010047",
+          "fila_banco": null
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "DISTRIBUIDORA ELÉCTRICA NORTE S.A.",
+      "cuit": "30530086578",
+      "tipo": "FA",
+      "numero": "0004-00019317",
+      "fecha": "2026-11-13",
+      "moneda": "ARS",
+      "total": "4853218.02",
+      "tc": "1",
+      "neto": "4301445.00",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-18",
+          "medio": "PAGO",
+          "importe": "4853218.02",
+          "detalle": "TRF INMEDIATA CUIT 30530086578",
+          "fila_banco": 2408
+        }
+      ],
+      "saldo_corte": "4853218.02",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "TRANSPORTES ANDINOS S.A.",
+      "cuit": "30773388997",
+      "tipo": "FA",
+      "numero": "0002-00020220",
+      "fecha": "2026-11-16",
+      "moneda": "ARS",
+      "total": "323363.92",
+      "tc": "1",
+      "neto": "267242.91",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "PAGO",
+          "importe": "323363.92",
+          "detalle": "TRANSF. ENVIADA A TRANSPORTES ANDINOS S.",
+          "fila_banco": 1158
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "LOGÍSTICA RÁPIDA S.R.L.",
+      "cuit": "30668616308",
+      "tipo": "NC A",
+      "numero": "0004-00022251",
+      "fecha": "2026-11-16",
+      "moneda": "ARS",
+      "total": "-134718.68",
+      "tc": "1",
+      "neto": "111337.75",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-16",
+          "medio": "NOTA DE CREDITO",
+          "importe": "-134718.68",
+          "detalle": "Aplicada a FA 0004-00006998",
+          "fila_banco": null
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "MANTENIMIENTO EDILICIO SUR S.R.L.",
+      "cuit": "30713982471",
+      "tipo": "FA",
+      "numero": "0003-00009693",
+      "fecha": "2026-11-17",
+      "moneda": "ARS",
+      "total": "1482310.55",
+      "tc": "1",
+      "neto": "1225050.04",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-15",
+          "medio": "PAGO",
+          "importe": "1482310.55",
+          "detalle": "TRF INMEDIATA CUIT 30713982471",
+          "fila_banco": 2174
+        }
+      ],
+      "saldo_corte": "1482310.55",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "FERRETERÍA INDUSTRIAL ROSARIO S.A.",
+      "cuit": "30686750216",
+      "tipo": "FA",
+      "numero": "0003-00018705",
+      "fecha": "2026-11-17",
+      "moneda": "ARS",
+      "total": "2731547.92",
+      "tc": "1",
+      "neto": "2257477.61",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-14",
+          "medio": "PAGO",
+          "importe": "2731547.92",
+          "detalle": "DEB. TRANSF FERRETERIA IND. RO OP-5129",
+          "fila_banco": 2121
+        }
+      ],
+      "saldo_corte": "2731547.92",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "ELECTRO MAYORISTA CUYO S.A.",
+      "cuit": "30762856489",
+      "tipo": "FA",
+      "numero": "0005-00016795",
+      "fecha": "2026-11-17",
+      "moneda": "ARS",
+      "total": "9927787.48",
+      "tc": "1",
+      "neto": "8204783.04",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-02",
+          "medio": "PAGO",
+          "importe": "9927787.48",
+          "detalle": "TRANSF. ENVIADA A ELECTRO MAYORISTA CUYO",
+          "fila_banco": 1632
+        }
+      ],
+      "saldo_corte": "9927787.48",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "TEXTIL SUDAMERICANA S.A.",
+      "cuit": "30570539696",
+      "tipo": "FA",
+      "numero": "0002-00017845",
+      "fecha": "2026-11-18",
+      "moneda": "ARS",
+      "total": "896542.17",
+      "tc": "1",
+      "neto": "740943.94",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-30",
+          "medio": "PAGO",
+          "importe": "896542.17",
+          "detalle": "TRF INMEDIATA CUIT 30570539696",
+          "fila_banco": 1454
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "MADERERA SAN JORGE S.R.L.",
+      "cuit": "30727965105",
+      "tipo": "FA",
+      "numero": "0003-00010676",
+      "fecha": "2026-11-18",
+      "moneda": "ARS",
+      "total": "3013888.48",
+      "tc": "1",
+      "neto": "2490816.93",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-04",
+          "medio": "RETENCION",
+          "importe": "49816.34",
+          "detalle": "GANANCIAS RG 830, cert. 04296-00091032",
+          "fila_banco": null
+        },
+        {
+          "fecha": "2026-12-04",
+          "medio": "RETENCION",
+          "importe": "37362.25",
+          "detalle": "IIBB BS AS, cert. 03286-00084622",
+          "fila_banco": null
+        },
+        {
+          "fecha": "2026-12-04",
+          "medio": "PAGO",
+          "importe": "2926709.89",
+          "detalle": "TRANSF. ENVIADA A MADERERA SAN JORGE",
+          "fila_banco": 1811
+        }
+      ],
+      "saldo_corte": "3013888.48",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "ENVASES LITORAL S.A.",
+      "cuit": "30650879120",
+      "tipo": "NC A",
+      "numero": "0004-00010418",
+      "fecha": "2026-11-18",
+      "moneda": "ARS",
+      "total": "-537611.37",
+      "tc": "1",
+      "neto": "444306.92",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-18",
+          "medio": "NOTA DE CREDITO",
+          "importe": "-537611.37",
+          "detalle": "Aplicada a FA 0004-00022557",
+          "fila_banco": null
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "ALQUILERES INDUSTRIALES OESTE S.A.",
+      "cuit": "30547274289",
+      "tipo": "FA",
+      "numero": "0004-00016824",
+      "fecha": "2026-11-18",
+      "moneda": "ARS",
+      "total": "3681949.09",
+      "tc": "1",
+      "neto": "3042933.13",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-11",
+          "medio": "PAGO",
+          "importe": "3681949.09",
+          "detalle": "DEB. TRANSF ALQUILERES IND. OE OP-5742",
+          "fila_banco": 545
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "ENVASES LITORAL S.A.",
+      "cuit": "30650879120",
+      "tipo": "FA",
+      "numero": "0003-00012605",
+      "fecha": "2026-11-19",
+      "moneda": "ARS",
+      "total": "1075062.59",
+      "tc": "1",
+      "neto": "870496.02",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-09",
+          "medio": "PAGO",
+          "importe": "1075062.59",
+          "detalle": "TRF INMEDIATA CUIT 30650879120",
+          "fila_banco": 1960
+        }
+      ],
+      "saldo_corte": "1075062.59",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "TELECOMUNICACIONES PAMPA S.A.",
+      "cuit": "30742636115",
+      "tipo": "FA",
+      "numero": "0003-00014425",
+      "fecha": "2026-11-19",
+      "moneda": "ARS",
+      "total": "2065733.67",
+      "tc": "1",
+      "neto": "1707217.91",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-04",
+          "medio": "PAGO",
+          "importe": "2065733.67",
+          "detalle": "TRANSF. ENVIADA A TELECOMUNICACIONES PAM",
+          "fila_banco": 1749
+        }
+      ],
+      "saldo_corte": "2065733.67",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "FERRETERÍA INDUSTRIAL ROSARIO S.A.",
+      "cuit": "30686750216",
+      "tipo": "FA",
+      "numero": "0004-00016662",
+      "fecha": "2026-11-19",
+      "moneda": "ARS",
+      "total": "5831239.74",
+      "tc": "1",
+      "neto": "4819206.38",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-27",
+          "medio": "PAGO",
+          "importe": "5831239.74",
+          "detalle": "TRF INMEDIATA CUIT 30686750216",
+          "fila_banco": 1385
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "GRÁFICA MODERNA S.A.",
+      "cuit": "30619667206",
+      "tipo": "FA",
+      "numero": "0005-00017047",
+      "fecha": "2026-11-20",
+      "moneda": "ARS",
+      "total": "1316961.44",
+      "tc": "1",
+      "neto": "1088397.88",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-02",
+          "medio": "PAGO",
+          "importe": "1316961.44",
+          "detalle": "TRANSF. ENVIADA A GRAFICA MODERNA",
+          "fila_banco": 1610
+        }
+      ],
+      "saldo_corte": "1316961.44",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "AGENCIA CREATIVA LUMEN S.R.L.",
+      "cuit": "30596503197",
+      "tipo": "FA",
+      "numero": "0004-00024738",
+      "fecha": "2026-11-24",
+      "moneda": "ARS",
+      "total": "947018.70",
+      "tc": "1",
+      "neto": "782660.08",
+      "nota": "",
+      "cancelaciones": [],
+      "saldo_corte": "947018.70",
+      "saldo_final": "947018.70"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "AGENCIA CREATIVA LUMEN S.R.L.",
+      "cuit": "30596503197",
+      "tipo": "FA",
+      "numero": "0001-00013361",
+      "fecha": "2026-11-25",
+      "moneda": "ARS",
+      "total": "176409.63",
+      "tc": "1",
+      "neto": "145793.08",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-29",
+          "medio": "PAGO",
+          "importe": "176409.63",
+          "detalle": "DEB. TRANSF AGENCIA LUMEN OP-8435",
+          "fila_banco": 2800
+        }
+      ],
+      "saldo_corte": "176409.63",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "SEGURIDAD INTEGRAL S.A.",
+      "cuit": "30752002499",
+      "tipo": "ND A",
+      "numero": "0002-00012763",
+      "fecha": "2026-11-25",
+      "moneda": "ARS",
+      "total": "62529.17",
+      "tc": "1",
+      "neto": "51677.00",
+      "nota": "",
+      "cancelaciones": [],
+      "saldo_corte": "62529.17",
+      "saldo_final": "62529.17"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "PLÁSTICOS AVELLANEDA S.A.",
+      "cuit": "30680544564",
+      "tipo": "FA",
+      "numero": "0002-00024155",
+      "fecha": "2026-11-25",
+      "moneda": "ARS",
+      "total": "533226.45",
+      "tc": "1",
+      "neto": "440683.02",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-10",
+          "medio": "PAGO",
+          "importe": "533226.45",
+          "detalle": "TRF INMEDIATA CUIT 30680544564",
+          "fila_banco": 2029
+        }
+      ],
+      "saldo_corte": "533226.45",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "INSTRUMENTAL EUROPEO S.A.",
+      "cuit": "30621984537",
+      "tipo": "FA",
+      "numero": "0003-00023154",
+      "fecha": "2026-11-25",
+      "moneda": "ARS",
+      "total": "37007549.19",
+      "tc": "1",
+      "neto": "18676.00",
+      "nota": "EUR 22597.96",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-04",
+          "medio": "PAGO",
+          "importe": "37007549.19",
+          "detalle": "DEB. TRANSF INSTRUMENTAL EUROP OP-2882",
+          "fila_banco": 1809
+        }
+      ],
+      "saldo_corte": "37007549.19",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "TEXTIL SUDAMERICANA S.A.",
+      "cuit": "30570539696",
+      "tipo": "FA",
+      "numero": "0002-00024155",
+      "fecha": "2026-11-26",
+      "moneda": "ARS",
+      "total": "892557.61",
+      "tc": "1",
+      "neto": "737650.92",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-17",
+          "medio": "PAGO",
+          "importe": "892557.61",
+          "detalle": "TRF INMEDIATA CUIT 30570539696",
+          "fila_banco": 2338
+        }
+      ],
+      "saldo_corte": "892557.61",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "GRÁFICA MODERNA S.A.",
+      "cuit": "30619667206",
+      "tipo": "NC A",
+      "numero": "0001-00010047",
+      "fecha": "2026-11-27",
+      "moneda": "ARS",
+      "total": "-1547224.63",
+      "tc": "1",
+      "neto": "1278698.04",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-27",
+          "medio": "NOTA DE CREDITO",
+          "importe": "-1547224.63",
+          "detalle": "Aplicada a FA 0004-00012335",
+          "fila_banco": null
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "TELECOMUNICACIONES PAMPA S.A.",
+      "cuit": "30742636115",
+      "tipo": "FA",
+      "numero": "0002-00011530",
+      "fecha": "2026-11-10",
+      "moneda": "ARS",
+      "total": "440062.54",
+      "tc": "1",
+      "neto": "363688.05",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-24",
+          "medio": "PAGO",
+          "importe": "440062.54",
+          "detalle": "TRANSF. ENVIADA A TELECOMUNICACIONES PAM",
+          "fila_banco": 1154
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "LABORATORIO DE CALIDAD AUSTRAL S.A.",
+      "cuit": "30603682760",
+      "tipo": "FA",
+      "numero": "0004-00002744",
+      "fecha": "2026-11-24",
+      "moneda": "ARS",
+      "total": "942700.16",
+      "tc": "1",
+      "neto": "779091.04",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-07",
+          "medio": "PAGO",
+          "importe": "942700.16",
+          "detalle": "TRANSF. ENVIADA A LABORATORIO CALIDAD AU",
+          "fila_banco": 1822
+        }
+      ],
+      "saldo_corte": "942700.16",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "TRANSPORTES DEL LITORAL S.A.",
+      "cuit": "30648006923",
+      "tipo": "FA",
+      "numero": "0002-00019672",
+      "fecha": "2026-11-05",
+      "moneda": "ARS",
+      "total": "952400.66",
+      "tc": "1",
+      "neto": "787107.99",
+      "nota": "",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-12",
+          "medio": "PAGO",
+          "importe": "952400.00",
+          "detalle": "TRF INMEDIATA CUIT 30648006923",
+          "fila_banco": 634
+        },
+        {
+          "fecha": "2026-11-12",
+          "medio": "REDONDEO",
+          "importe": "0.66",
+          "detalle": "Diferencia de redondeo en el pago",
+          "fila_banco": null
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "MANTENIMIENTO EDILICIO SUR S.R.L.",
+      "cuit": "30713982471",
+      "tipo": "FA",
+      "numero": "0004-00022981",
+      "fecha": "2026-11-09",
+      "moneda": "ARS",
+      "total": "475139.08",
+      "tc": "1",
+      "neto": "392676.93",
+      "nota": "Importe según el libro: comprobante ilegible",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-27",
+          "medio": "PAGO",
+          "importe": "475139.08",
+          "detalle": "TRF INMEDIATA CUIT 30713982471",
+          "fila_banco": 1405
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "CONSULTORA DELTA S.A.",
+      "cuit": "30527086361",
+      "tipo": "FA",
+      "numero": "0001-00023431",
+      "fecha": "2026-11-10",
+      "moneda": "ARS",
+      "total": "918618.69",
+      "tc": "1",
+      "neto": "759189.00",
+      "nota": "Importe según el libro: sin comprobante",
+      "cancelaciones": [
+        {
+          "fecha": "2026-11-20",
+          "medio": "PAGO",
+          "importe": "918618.69",
+          "detalle": "TRF INMEDIATA CUIT 30527086361",
+          "fila_banco": 1081
+        }
+      ],
+      "saldo_corte": "0.00",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "NOVIEMBRE",
+      "proveedor": "LIMPIEZA TOTAL S.R.L.",
+      "cuit": "30683815027",
+      "tipo": "FA",
+      "numero": "0001-00015880",
+      "fecha": "2026-11-30",
+      "moneda": "ARS",
+      "total": "151181.03",
+      "tc": "1",
+      "neto": "124943.00",
+      "nota": "No está en el libro de compras",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-14",
+          "medio": "PAGO",
+          "importe": "151181.03",
+          "detalle": "TRF INMEDIATA CUIT 30683815027",
+          "fila_banco": 2161
+        }
+      ],
+      "saldo_corte": "151181.03",
+      "saldo_final": "0.00"
+    },
+    {
+      "origen": "DICIEMBRE",
+      "proveedor": "TELECOMUNICACIONES PAMPA S.A.",
+      "cuit": "30742636115",
+      "tipo": "FA",
+      "numero": "0003-00001597",
+      "fecha": "2026-12-01",
+      "moneda": "ARS",
+      "total": "409623.71",
+      "tc": "1",
+      "neto": "338531.99",
+      "nota": "Posterior al cierre",
+      "cancelaciones": [
+        {
+          "fecha": "2026-12-16",
+          "medio": "PAGO",
+          "importe": "409623.71",
+          "detalle": "TRF INMEDIATA CUIT 30742636115",
+          "fila_banco": 2254
+        }
+      ],
+      "saldo_corte": "409623.71",
+      "saldo_final": "0.00"
+    }
+  ],
+  "pagos": [
+    {
+      "fecha": "2026-11-03",
+      "cuenta": "ARS",
+      "fila": 139,
+      "concepto": "TRF INMEDIATA CUIT 30686750216",
+      "importe": "1490682.00",
+      "proveedor": "FERRETERÍA INDUSTRIAL ROSARIO S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0001-00004500"
+    },
+    {
+      "fecha": "2026-11-05",
+      "cuenta": "ARS",
+      "fila": 280,
+      "concepto": "TRANSF. ENVIADA A ALQUILERES IND. OESTE ",
+      "importe": "914906.00",
+      "proveedor": "ALQUILERES INDUSTRIALES OESTE S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0002-00012635"
+    },
+    {
+      "fecha": "2026-11-06",
+      "cuenta": "ARS",
+      "fila": 327,
+      "concepto": "PAGO PROVEEDORES PAPELERA.SUR.MP",
+      "importe": "645013.50",
+      "proveedor": "PAPELERA DEL SUR S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0001-00007917"
+    },
+    {
+      "fecha": "2026-11-06",
+      "cuenta": "ARS",
+      "fila": 335,
+      "concepto": "TRANSF. ENVIADA A COMBUSTIBLES DEL CENTR",
+      "importe": "3540365.00",
+      "proveedor": "COMBUSTIBLES DEL CENTRO S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0002-00023334"
+    },
+    {
+      "fecha": "2026-11-09",
+      "cuenta": "ARS",
+      "fila": 373,
+      "concepto": "TRANSF. ENVIADA A TRANSPORTES DEL LITORA",
+      "importe": "883180.00",
+      "proveedor": "TRANSPORTES DEL LITORAL S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0001-00013120"
+    },
+    {
+      "fecha": "2026-11-09",
+      "cuenta": "ARS",
+      "fila": 377,
+      "concepto": "TRF INMEDIATA CUIT 30773388997",
+      "importe": "4193314.00",
+      "proveedor": "TRANSPORTES ANDINOS S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0002-00004561"
+    },
+    {
+      "fecha": "2026-11-09",
+      "cuenta": "ARS",
+      "fila": 425,
+      "concepto": "TRANSF. ENVIADA A GRAFICA MODERNA",
+      "importe": "4335296.00",
+      "proveedor": "GRÁFICA MODERNA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0002-00006695"
+    },
+    {
+      "fecha": "2026-11-09",
+      "cuenta": "ARS",
+      "fila": 428,
+      "concepto": "PAGO PROVEEDORES QUIMICA.PLATA.PAGOS",
+      "importe": "1441349.61",
+      "proveedor": "QUÍMICA DEL PLATA S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Pago parcial, por referencia",
+      "facturas": "FA 0001-00006312"
+    },
+    {
+      "fecha": "2026-11-09",
+      "cuenta": "ARS",
+      "fila": 432,
+      "concepto": "TRANSF. ENVIADA A INSUMOS AGRO PAMPA S.A",
+      "importe": "264540.00",
+      "proveedor": "INSUMOS AGRO PAMPA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0001-00001796"
+    },
+    {
+      "fecha": "2026-11-09",
+      "cuenta": "ARS",
+      "fila": 441,
+      "concepto": "TRANSF. ENVIADA A PLASTICOS AVELLANEDA S",
+      "importe": "4071254.00",
+      "proveedor": "PLÁSTICOS AVELLANEDA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0001-00007840"
+    },
+    {
+      "fecha": "2026-11-09",
+      "cuenta": "ARS",
+      "fila": 458,
+      "concepto": "PAGO PROVEEDORES QUIMICA.PLATA.PAGOS",
+      "importe": "2651776.00",
+      "proveedor": "QUÍMICA DEL PLATA S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Suma de varias facturas",
+      "facturas": "FA 0003-00017894, FA 0003-00020703"
+    },
+    {
+      "fecha": "2026-11-10",
+      "cuenta": "ARS",
+      "fila": 515,
+      "concepto": "TRANSF. ENVIADA A FERRETERIA IND. ROSARI",
+      "importe": "4136620.00",
+      "proveedor": "FERRETERÍA INDUSTRIAL ROSARIO S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0002-00017102"
+    },
+    {
+      "fecha": "2026-11-10",
+      "cuenta": "ARS",
+      "fila": 525,
+      "concepto": "PAGO PROVEEDORES MADERERA.SAN.COBROS",
+      "importe": "2314288.61",
+      "proveedor": "MADERERA SAN JORGE S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0002-00004411"
+    },
+    {
+      "fecha": "2026-11-11",
+      "cuenta": "ARS",
+      "fila": 535,
+      "concepto": "TRANSF. ENVIADA A INSUMOS AGRO PAMPA S.A",
+      "importe": "3402741.00",
+      "proveedor": "INSUMOS AGRO PAMPA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0002-00020951"
+    },
+    {
+      "fecha": "2026-11-11",
+      "cuenta": "ARS",
+      "fila": 540,
+      "concepto": "TRANSF. ENVIADA A TRANSPORTES DEL LITORA",
+      "importe": "931669.00",
+      "proveedor": "TRANSPORTES DEL LITORAL S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0001-00017196"
+    },
+    {
+      "fecha": "2026-11-11",
+      "cuenta": "ARS",
+      "fila": 545,
+      "concepto": "DEB. TRANSF ALQUILERES IND. OE OP-5742",
+      "importe": "3681949.09",
+      "proveedor": "ALQUILERES INDUSTRIALES OESTE S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0004-00016824"
+    },
+    {
+      "fecha": "2026-11-11",
+      "cuenta": "ARS",
+      "fila": 561,
+      "concepto": "DEB. TRANSF TRANSPORTES ANDINO OP-9639",
+      "importe": "1347333.00",
+      "proveedor": "TRANSPORTES ANDINOS S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0002-00002772"
+    },
+    {
+      "fecha": "2026-11-12",
+      "cuenta": "ARS",
+      "fila": 634,
+      "concepto": "TRF INMEDIATA CUIT 30648006923",
+      "importe": "952400.00",
+      "proveedor": "TRANSPORTES DEL LITORAL S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0002-00019672"
+    },
+    {
+      "fecha": "2026-11-12",
+      "cuenta": "ARS",
+      "fila": 651,
+      "concepto": "TRANSF. ENVIADA A CLIMATIZACION INTEGRAL",
+      "importe": "775894.00",
+      "proveedor": "CLIMATIZACIÓN INTEGRAL S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0002-00023209"
+    },
+    {
+      "fecha": "2026-11-13",
+      "cuenta": "ARS",
+      "fila": 736,
+      "concepto": "PAGO PROVEEDORES IMPRENTA.GRAFICA.MP",
+      "importe": "3638335.00",
+      "proveedor": "IMPRENTA GRÁFICA NORTE S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0001-00017536"
+    },
+    {
+      "fecha": "2026-11-16",
+      "cuenta": "ARS",
+      "fila": 783,
+      "concepto": "DEB. TRANSF DISTRIB. ELECTRICA OP-7513",
+      "importe": "1358762.00",
+      "proveedor": "DISTRIBUIDORA ELÉCTRICA NORTE S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Pago parcial, por referencia",
+      "facturas": "FA 0001-00010555"
+    },
+    {
+      "fecha": "2026-11-16",
+      "cuenta": "ARS",
+      "fila": 785,
+      "concepto": "DEB. TRANSF LOGISTICA RAPIDA S OP-4005",
+      "importe": "1606327.00",
+      "proveedor": "LOGÍSTICA RÁPIDA S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0002-00008752"
+    },
+    {
+      "fecha": "2026-11-16",
+      "cuenta": "ARS",
+      "fila": 795,
+      "concepto": "CHEQUE CLEARING N° 86123753",
+      "importe": "1878460.85",
+      "proveedor": "DISTRIBUIDORA ELÉCTRICA NORTE S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Cheque: solo por importe",
+      "facturas": "FA 0003-00015563"
+    },
+    {
+      "fecha": "2026-11-16",
+      "cuenta": "ARS",
+      "fila": 803,
+      "concepto": "TRANSF. ENVIADA A IMPRENTA GRAFICA NORTE",
+      "importe": "1805083.20",
+      "proveedor": "IMPRENTA GRÁFICA NORTE S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0003-00001890"
+    },
+    {
+      "fecha": "2026-11-16",
+      "cuenta": "ARS",
+      "fila": 808,
+      "concepto": "TRF INMEDIATA CUIT 30539970005",
+      "importe": "6213947.73",
+      "proveedor": "PAPELERA DEL SUR S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Suma de varias facturas",
+      "facturas": "FA 0004-00016291, FA 0004-00001505, FA 0004-00010564"
+    },
+    {
+      "fecha": "2026-11-16",
+      "cuenta": "ARS",
+      "fila": 829,
+      "concepto": "PAGO PROVEEDORES GRAFICA.MODERNA.PAGOS",
+      "importe": "1405577.00",
+      "proveedor": "GRÁFICA MODERNA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0003-00023747"
+    },
+    {
+      "fecha": "2026-11-16",
+      "cuenta": "ARS",
+      "fila": 836,
+      "concepto": "TRANSF. ENVIADA A PAPELERA DEL SUR SA",
+      "importe": "1315183.00",
+      "proveedor": "PAPELERA DEL SUR S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0001-00019072"
+    },
+    {
+      "fecha": "2026-11-16",
+      "cuenta": "ARS",
+      "fila": 841,
+      "concepto": "TRANSF. ENVIADA A TEXTIL SUDAMERICANA SA",
+      "importe": "1967092.29",
+      "proveedor": "TEXTIL SUDAMERICANA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0003-00004072"
+    },
+    {
+      "fecha": "2026-11-17",
+      "cuenta": "ARS",
+      "fila": 879,
+      "concepto": "TRANSF. ENVIADA A ENVASES LITORAL SA",
+      "importe": "2951275.00",
+      "proveedor": "ENVASES LITORAL S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0002-00010074"
+    },
+    {
+      "fecha": "2026-11-17",
+      "cuenta": "ARS",
+      "fila": 887,
+      "concepto": "TRANSF. ENVIADA A INSUMOS AGRO PAMPA S.A",
+      "importe": "608307.00",
+      "proveedor": "INSUMOS AGRO PAMPA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0002-00015452"
+    },
+    {
+      "fecha": "2026-11-17",
+      "cuenta": "ARS",
+      "fila": 890,
+      "concepto": "TRF INMEDIATA CUIT 30628599205",
+      "importe": "696406.00",
+      "proveedor": "",
+      "estado": "SIN_IDENTIFICAR",
+      "criterio": "",
+      "facturas": ""
+    },
+    {
+      "fecha": "2026-11-17",
+      "cuenta": "ARS",
+      "fila": 891,
+      "concepto": "DEB. TRANSF ENVASES LITORAL SA OP-6660",
+      "importe": "1792037.91",
+      "proveedor": "ENVASES LITORAL S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0004-00022557"
+    },
+    {
+      "fecha": "2026-11-19",
+      "cuenta": "ARS",
+      "fila": 1028,
+      "concepto": "TRF INMEDIATA CUIT 30650879120",
+      "importe": "1752314.00",
+      "proveedor": "ENVASES LITORAL S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0002-00003414"
+    },
+    {
+      "fecha": "2026-11-19",
+      "cuenta": "ARS",
+      "fila": 1045,
+      "concepto": "PAGO PROVEEDORES SERVICIOS.INFORMATICOS.COBROS",
+      "importe": "510557.08",
+      "proveedor": "SERVICIOS INFORMÁTICOS PATAGONIA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0004-00013643"
+    },
+    {
+      "fecha": "2026-11-20",
+      "cuenta": "ARS",
+      "fila": 1081,
+      "concepto": "TRF INMEDIATA CUIT 30527086361",
+      "importe": "918618.69",
+      "proveedor": "CONSULTORA DELTA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0001-00023431"
+    },
+    {
+      "fecha": "2026-11-20",
+      "cuenta": "ARS",
+      "fila": 1112,
+      "concepto": "TRF INMEDIATA CUIT 30773388997",
+      "importe": "764614.00",
+      "proveedor": "TRANSPORTES ANDINOS S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0003-00013025"
+    },
+    {
+      "fecha": "2026-11-20",
+      "cuenta": "ARS",
+      "fila": 1118,
+      "concepto": "TRF INMEDIATA CUIT 30668616308",
+      "importe": "872857.00",
+      "proveedor": "LOGÍSTICA RÁPIDA S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0001-00005015"
+    },
+    {
+      "fecha": "2026-11-20",
+      "cuenta": "ARS",
+      "fila": 1128,
+      "concepto": "TRANSF. ENVIADA A MADERERA SAN JORGE",
+      "importe": "3460897.00",
+      "proveedor": "MADERERA SAN JORGE S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0003-00015946"
+    },
+    {
+      "fecha": "2026-11-24",
+      "cuenta": "ARS",
+      "fila": 1147,
+      "concepto": "DEB. TRANSF LOGISTICA RAPIDA S OP-8062",
+      "importe": "616109.41",
+      "proveedor": "LOGÍSTICA RÁPIDA S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0004-00006998"
+    },
+    {
+      "fecha": "2026-11-24",
+      "cuenta": "ARS",
+      "fila": 1154,
+      "concepto": "TRANSF. ENVIADA A TELECOMUNICACIONES PAM",
+      "importe": "440062.54",
+      "proveedor": "TELECOMUNICACIONES PAMPA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0002-00011530"
+    },
+    {
+      "fecha": "2026-11-24",
+      "cuenta": "ARS",
+      "fila": 1158,
+      "concepto": "TRANSF. ENVIADA A TRANSPORTES ANDINOS S.",
+      "importe": "2289716.58",
+      "proveedor": "TRANSPORTES ANDINOS S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Suma de varias facturas",
+      "facturas": "FA 0005-00011285, FA 0004-00006079, FA 0002-00020220"
+    },
+    {
+      "fecha": "2026-11-24",
+      "cuenta": "ARS",
+      "fila": 1167,
+      "concepto": "TRF INMEDIATA CUIT 30584393795",
+      "importe": "634821.65",
+      "proveedor": "CLIMATIZACIÓN INTEGRAL S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0005-00004644"
+    },
+    {
+      "fecha": "2026-11-24",
+      "cuenta": "ARS",
+      "fila": 1171,
+      "concepto": "TRF INMEDIATA CUIT 30686750216",
+      "importe": "1371142.32",
+      "proveedor": "FERRETERÍA INDUSTRIAL ROSARIO S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0001-00013556"
+    },
+    {
+      "fecha": "2026-11-24",
+      "cuenta": "ARS",
+      "fila": 1175,
+      "concepto": "TRANSF. ENVIADA A TEXTIL SUDAMERICANA SA",
+      "importe": "2359066.81",
+      "proveedor": "TEXTIL SUDAMERICANA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0005-00001967"
+    },
+    {
+      "fecha": "2026-11-24",
+      "cuenta": "ARS",
+      "fila": 1186,
+      "concepto": "DEB. TRANSF COMBUSTIBLES DEL C OP-2738",
+      "importe": "1800317.50",
+      "proveedor": "COMBUSTIBLES DEL CENTRO S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0002-00022007"
+    },
+    {
+      "fecha": "2026-11-27",
+      "cuenta": "ARS",
+      "fila": 1373,
+      "concepto": "TRANSF. ENVIADA A CLIMATIZACION INTEGRAL",
+      "importe": "1177372.27",
+      "proveedor": "CLIMATIZACIÓN INTEGRAL S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0002-00020644"
+    },
+    {
+      "fecha": "2026-11-27",
+      "cuenta": "ARS",
+      "fila": 1385,
+      "concepto": "TRF INMEDIATA CUIT 30686750216",
+      "importe": "5831239.74",
+      "proveedor": "FERRETERÍA INDUSTRIAL ROSARIO S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0004-00016662"
+    },
+    {
+      "fecha": "2026-11-27",
+      "cuenta": "ARS",
+      "fila": 1405,
+      "concepto": "TRF INMEDIATA CUIT 30713982471",
+      "importe": "475139.08",
+      "proveedor": "MANTENIMIENTO EDILICIO SUR S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0004-00022981"
+    },
+    {
+      "fecha": "2026-11-30",
+      "cuenta": "ARS",
+      "fila": 1443,
+      "concepto": "TRANSF. ENVIADA A LABORATORIO CALIDAD AU",
+      "importe": "1452153.62",
+      "proveedor": "LABORATORIO DE CALIDAD AUSTRAL S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0002-00015979"
+    },
+    {
+      "fecha": "2026-11-30",
+      "cuenta": "ARS",
+      "fila": 1445,
+      "concepto": "PAGO PROVEEDORES SERVICIOS.INFORMATICOS.COBROS",
+      "importe": "2089167.80",
+      "proveedor": "SERVICIOS INFORMÁTICOS PATAGONIA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0003-00003761"
+    },
+    {
+      "fecha": "2026-11-30",
+      "cuenta": "ARS",
+      "fila": 1448,
+      "concepto": "TRF INMEDIATA CUIT 20641672681",
+      "importe": "516463.00",
+      "proveedor": "FERRARO MARTÍN ALEJANDRO",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FC 0001-00016428"
+    },
+    {
+      "fecha": "2026-11-30",
+      "cuenta": "ARS",
+      "fila": 1454,
+      "concepto": "TRF INMEDIATA CUIT 30570539696",
+      "importe": "896542.17",
+      "proveedor": "TEXTIL SUDAMERICANA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0002-00017845"
+    },
+    {
+      "fecha": "2026-11-30",
+      "cuenta": "ARS",
+      "fila": 1481,
+      "concepto": "TRANSF. ENVIADA A QUIMICA DEL PLATA",
+      "importe": "960899.74",
+      "proveedor": "QUÍMICA DEL PLATA S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0001-00006312"
+    },
+    {
+      "fecha": "2026-11-30",
+      "cuenta": "ARS",
+      "fila": 1494,
+      "concepto": "DEB. TRANSF TELECOMUNICACIONES OP-2188",
+      "importe": "2065733.67",
+      "proveedor": "TELECOMUNICACIONES PAMPA S.A.",
+      "estado": "RECHAZADO",
+      "criterio": "Devuelto el 01/12/2026",
+      "facturas": ""
+    },
+    {
+      "fecha": "2026-11-30",
+      "cuenta": "ARS",
+      "fila": 1509,
+      "concepto": "TRANSF. ENVIADA A MANT. EDILICIO SUR",
+      "importe": "605629.16",
+      "proveedor": "MANTENIMIENTO EDILICIO SUR S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0005-00001719"
+    },
+    {
+      "fecha": "2026-12-01",
+      "cuenta": "ARS",
+      "fila": 1537,
+      "concepto": "DEB. TRANSF TRANSPORTES ANDINO OP-1351",
+      "importe": "19141355.78",
+      "proveedor": "TRANSPORTES ANDINOS S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0002-00017671"
+    },
+    {
+      "fecha": "2026-12-01",
+      "cuenta": "ARS",
+      "fila": 1569,
+      "concepto": "TRANSF. ENVIADA A QUIMICA DEL PLATA",
+      "importe": "951263.02",
+      "proveedor": "QUÍMICA DEL PLATA S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FB 0004-00007535"
+    },
+    {
+      "fecha": "2026-12-02",
+      "cuenta": "ARS",
+      "fila": 1610,
+      "concepto": "TRANSF. ENVIADA A GRAFICA MODERNA",
+      "importe": "1316961.44",
+      "proveedor": "GRÁFICA MODERNA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0005-00017047"
+    },
+    {
+      "fecha": "2026-12-02",
+      "cuenta": "ARS",
+      "fila": 1632,
+      "concepto": "TRANSF. ENVIADA A ELECTRO MAYORISTA CUYO",
+      "importe": "9927787.48",
+      "proveedor": "ELECTRO MAYORISTA CUYO S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0005-00016795"
+    },
+    {
+      "fecha": "2026-12-04",
+      "cuenta": "ARS",
+      "fila": 1749,
+      "concepto": "TRANSF. ENVIADA A TELECOMUNICACIONES PAM",
+      "importe": "2065733.67",
+      "proveedor": "TELECOMUNICACIONES PAMPA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0003-00014425"
+    },
+    {
+      "fecha": "2026-12-04",
+      "cuenta": "ARS",
+      "fila": 1777,
+      "concepto": "CHEQUE CLEARING N° 18022617",
+      "importe": "258676.00",
+      "proveedor": "",
+      "estado": "SIN_IDENTIFICAR",
+      "criterio": "",
+      "facturas": ""
+    },
+    {
+      "fecha": "2026-12-04",
+      "cuenta": "ARS",
+      "fila": 1780,
+      "concepto": "PAGO PROVEEDORES PLASTICOS.AVELLANEDA.CTA",
+      "importe": "885693.49",
+      "proveedor": "PLÁSTICOS AVELLANEDA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0004-00016821"
+    },
+    {
+      "fecha": "2026-12-04",
+      "cuenta": "ARS",
+      "fila": 1805,
+      "concepto": "CHEQUE CLEARING N° 67980746",
+      "importe": "1917992.75",
+      "proveedor": "INSUMOS AGRO PAMPA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Cheque: solo por importe",
+      "facturas": "FA 0001-00015785"
+    },
+    {
+      "fecha": "2026-12-04",
+      "cuenta": "ARS",
+      "fila": 1809,
+      "concepto": "DEB. TRANSF INSTRUMENTAL EUROP OP-2882",
+      "importe": "37007549.19",
+      "proveedor": "INSTRUMENTAL EUROPEO S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0003-00023154"
+    },
+    {
+      "fecha": "2026-12-04",
+      "cuenta": "ARS",
+      "fila": 1811,
+      "concepto": "TRANSF. ENVIADA A MADERERA SAN JORGE",
+      "importe": "2926709.89",
+      "proveedor": "MADERERA SAN JORGE S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0003-00010676"
+    },
+    {
+      "fecha": "2026-12-07",
+      "cuenta": "ARS",
+      "fila": 1822,
+      "concepto": "TRANSF. ENVIADA A LABORATORIO CALIDAD AU",
+      "importe": "942700.16",
+      "proveedor": "LABORATORIO DE CALIDAD AUSTRAL S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0004-00002744"
+    },
+    {
+      "fecha": "2026-12-07",
+      "cuenta": "ARS",
+      "fila": 1865,
+      "concepto": "DEB. TRANSF COMBUSTIBLES DEL C OP-1661",
+      "importe": "881059.16",
+      "proveedor": "COMBUSTIBLES DEL CENTRO S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0001-00012396"
+    },
+    {
+      "fecha": "2026-12-07",
+      "cuenta": "ARS",
+      "fila": 1891,
+      "concepto": "DEB. TRANSF SERV. INFORMATICOS OP-9890",
+      "importe": "1062920.91",
+      "proveedor": "SERVICIOS INFORMÁTICOS PATAGONIA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0001-00008951"
+    },
+    {
+      "fecha": "2026-12-09",
+      "cuenta": "ARS",
+      "fila": 1898,
+      "concepto": "PAGO PROVEEDORES ALQUILERES.INDUSTRIALES.MP",
+      "importe": "560046.06",
+      "proveedor": "ALQUILERES INDUSTRIALES OESTE S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0003-00021242"
+    },
+    {
+      "fecha": "2026-12-09",
+      "cuenta": "ARS",
+      "fila": 1912,
+      "concepto": "TRF INMEDIATA CUIT 30648006923",
+      "importe": "308975.90",
+      "proveedor": "TRANSPORTES DEL LITORAL S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0001-00001328"
+    },
+    {
+      "fecha": "2026-12-09",
+      "cuenta": "ARS",
+      "fila": 1960,
+      "concepto": "TRF INMEDIATA CUIT 30650879120",
+      "importe": "1075062.59",
+      "proveedor": "ENVASES LITORAL S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0003-00012605"
+    },
+    {
+      "fecha": "2026-12-09",
+      "cuenta": "ARS",
+      "fila": 1961,
+      "concepto": "PAGO PROVEEDORES PLASTICOS.AVELLANEDA.CTA",
+      "importe": "2833251.00",
+      "proveedor": "PLÁSTICOS AVELLANEDA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0003-00023089"
+    },
+    {
+      "fecha": "2026-12-10",
+      "cuenta": "ARS",
+      "fila": 2029,
+      "concepto": "TRF INMEDIATA CUIT 30680544564",
+      "importe": "533226.45",
+      "proveedor": "PLÁSTICOS AVELLANEDA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0002-00024155"
+    },
+    {
+      "fecha": "2026-12-11",
+      "cuenta": "ARS",
+      "fila": 2058,
+      "concepto": "TRF INMEDIATA CUIT 30752002499",
+      "importe": "1376775.51",
+      "proveedor": "SEGURIDAD INTEGRAL S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0005-00023516"
+    },
+    {
+      "fecha": "2026-12-11",
+      "cuenta": "ARS",
+      "fila": 2090,
+      "concepto": "TRF INMEDIATA CUIT 30701672429",
+      "importe": "747697.83",
+      "proveedor": "IMPRENTA GRÁFICA NORTE S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0005-00023693"
+    },
+    {
+      "fecha": "2026-12-14",
+      "cuenta": "ARS",
+      "fila": 2121,
+      "concepto": "DEB. TRANSF FERRETERIA IND. RO OP-5129",
+      "importe": "2731547.92",
+      "proveedor": "FERRETERÍA INDUSTRIAL ROSARIO S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0003-00018705"
+    },
+    {
+      "fecha": "2026-12-14",
+      "cuenta": "ARS",
+      "fila": 2161,
+      "concepto": "TRF INMEDIATA CUIT 30683815027",
+      "importe": "151181.03",
+      "proveedor": "LIMPIEZA TOTAL S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0001-00015880"
+    },
+    {
+      "fecha": "2026-12-15",
+      "cuenta": "ARS",
+      "fila": 2174,
+      "concepto": "TRF INMEDIATA CUIT 30713982471",
+      "importe": "1482310.55",
+      "proveedor": "MANTENIMIENTO EDILICIO SUR S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0003-00009693"
+    },
+    {
+      "fecha": "2026-12-16",
+      "cuenta": "ARS",
+      "fila": 2254,
+      "concepto": "TRF INMEDIATA CUIT 30742636115",
+      "importe": "409623.71",
+      "proveedor": "TELECOMUNICACIONES PAMPA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0003-00001597"
+    },
+    {
+      "fecha": "2026-12-17",
+      "cuenta": "ARS",
+      "fila": 2338,
+      "concepto": "TRF INMEDIATA CUIT 30570539696",
+      "importe": "892557.61",
+      "proveedor": "TEXTIL SUDAMERICANA S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0002-00024155"
+    },
+    {
+      "fecha": "2026-12-18",
+      "cuenta": "ARS",
+      "fila": 2408,
+      "concepto": "TRF INMEDIATA CUIT 30530086578",
+      "importe": "4853218.02",
+      "proveedor": "DISTRIBUIDORA ELÉCTRICA NORTE S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Referencia e importe",
+      "facturas": "FA 0004-00019317"
+    },
+    {
+      "fecha": "2026-12-21",
+      "cuenta": "ARS",
+      "fila": 2461,
+      "concepto": "TRF INMEDIATA CUIT 30713982471",
+      "importe": "1482310.55",
+      "proveedor": "MANTENIMIENTO EDILICIO SUR S.R.L.",
+      "estado": "POSIBLE_DUPLICADO",
+      "criterio": "Igual al pago del 15/12/2026",
+      "facturas": "FA 0003-00009693"
+    },
+    {
+      "fecha": "2026-12-29",
+      "cuenta": "ARS",
+      "fila": 2800,
+      "concepto": "DEB. TRANSF AGENCIA LUMEN OP-8435",
+      "importe": "176409.63",
+      "proveedor": "AGENCIA CREATIVA LUMEN S.R.L.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0001-00013361"
+    },
+    {
+      "fecha": "2026-11-16",
+      "cuenta": "USD",
+      "fila": 8,
+      "concepto": "TRANSF. EXTERIOR/LOCAL USD NUBESOFT S.A.",
+      "importe": "1785.96",
+      "proveedor": "NUBESOFT S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0005-00009799"
+    },
+    {
+      "fecha": "2026-11-16",
+      "cuenta": "USD",
+      "fila": 10,
+      "concepto": "TRANSF. EXTERIOR/LOCAL USD NUBESOFT S.A.",
+      "importe": "1461.68",
+      "proveedor": "NUBESOFT S.A.",
+      "estado": "ASIGNADO",
+      "criterio": "Proveedor e importe",
+      "facturas": "FA 0005-00018283"
+    }
+  ],
+  "otros_egresos": {
+    "Comisiones bancarias e IVA": "78226.50",
+    "Impuesto a los débitos y créditos": "8175303.68",
+    "Sueldos": "104318345.00",
+    "Plazo fijo": "80000000.00",
+    "Percepciones IIBB SIRCREB": "663362.00",
+    "Impuestos AFIP": "49457046.00",
+    "Servicios con débito automático": "3028454.00"
+  },
+  "hallazgos": [
+    {
+      "severidad": "ALTA",
+      "categoria": "Pagada sin comprobante",
+      "proveedor": "CONSULTORA DELTA S.A.",
+      "comprobante": "FA 0001-00023431",
+      "detalle": "Se pagaron $918.618,69 sin tener la factura",
+      "accion": "Pedir el comprobante al proveedor",
+      "fila_libro": null,
+      "archivo": ""
+    },
+    {
+      "severidad": "ALTA",
+      "categoria": "Pago sin identificar",
+      "proveedor": "Desconocido",
+      "comprobante": "",
+      "detalle": "TRF INMEDIATA CUIT 30628599205, 17/11/2026, $696.406,00 (banco, fila 890). El CUIT no es de ningún proveedor registrado",
+      "accion": "Averiguar a quién se pagó y por qué concepto",
+      "fila_libro": null,
+      "archivo": ""
+    },
+    {
+      "severidad": "ALTA",
+      "categoria": "Pago sin identificar",
+      "proveedor": "Desconocido",
+      "comprobante": "",
+      "detalle": "CHEQUE CLEARING N° 18022617, 04/12/2026, $258.676,00 (banco, fila 1777)",
+      "accion": "Averiguar a quién se pagó y por qué concepto",
+      "fila_libro": null,
+      "archivo": ""
+    },
+    {
+      "severidad": "ALTA",
+      "categoria": "Posible pago duplicado",
+      "proveedor": "MANTENIMIENTO EDILICIO SUR S.R.L.",
+      "comprobante": "FA 0003-00009693",
+      "detalle": "TRF INMEDIATA CUIT 30713982471, 21/12/2026, $1.482.310,55 (banco, fila 2461). Igual al pago del 15/12/2026",
+      "accion": "Confirmar con el proveedor y pedir la devolución o tomarlo a cuenta",
+      "fila_libro": null,
+      "archivo": ""
+    },
+    {
+      "severidad": "ALTA",
+      "categoria": "Saldo a favor",
+      "proveedor": "ENVASES LITORAL S.A.",
+      "comprobante": "FA 0004-00022557",
+      "detalle": "Se pagó completa y después llegó una nota de crédito: quedan $537.611,37 a favor",
+      "accion": "Pedir la devolución o descontarlo del próximo pago",
+      "fila_libro": null,
+      "archivo": ""
+    },
+    {
+      "severidad": "ALTA",
+      "categoria": "Transferencia rechazada",
+      "proveedor": "TELECOMUNICACIONES PAMPA S.A.",
+      "comprobante": "FA 0003-00014425",
+      "detalle": "$2.065.733,67 salió el 30/11/2026 y volvió el 01/12/2026",
+      "accion": "La deuda seguía pendiente al corte, aunque el banco muestre el débito",
+      "fila_libro": null,
+      "archivo": ""
+    },
+    {
+      "severidad": "MEDIA",
+      "categoria": "Cheque asignado por importe",
+      "proveedor": "DISTRIBUIDORA ELÉCTRICA NORTE S.A.",
+      "comprobante": "FA 0003-00015563",
+      "detalle": "CHEQUE CLEARING N° 86123753, 16/11/2026, $1.878.460,85 (banco, fila 795)",
+      "accion": "Verificar el beneficiario en la chequera: el banco no lo informa",
+      "fila_libro": null,
+      "archivo": ""
+    },
+    {
+      "severidad": "MEDIA",
+      "categoria": "Cheque asignado por importe",
+      "proveedor": "INSUMOS AGRO PAMPA S.A.",
+      "comprobante": "FA 0001-00015785",
+      "detalle": "CHEQUE CLEARING N° 67980746, 04/12/2026, $1.917.992,75 (banco, fila 1805)",
+      "accion": "Verificar el beneficiario en la chequera: el banco no lo informa",
+      "fila_libro": null,
+      "archivo": ""
+    },
+    {
+      "severidad": "MEDIA",
+      "categoria": "Pago anterior a la factura",
+      "proveedor": "ALQUILERES INDUSTRIALES OESTE S.A.",
+      "comprobante": "FA 0004-00016824",
+      "detalle": "DEB. TRANSF ALQUILERES IND. OE OP-5742, 11/11/2026, $3.681.949,09 (banco, fila 545). La factura es del 18/11/2026",
+      "accion": "Confirmar que fue un anticipo",
+      "fila_libro": null,
+      "archivo": ""
+    },
+    {
+      "severidad": "BAJA",
+      "categoria": "Diferencia de cambio",
+      "proveedor": "NUBESOFT S.A.",
+      "comprobante": "FA 0005-00009799",
+      "detalle": "USD 1785.96: registrada a 1406.25 y pagada el 16/11/2026 a 1429.33 (BNA vendedor). Pérdida de $41.219,96",
+      "accion": "Registrar la diferencia de cambio",
+      "fila_libro": null,
+      "archivo": ""
+    },
+    {
+      "severidad": "BAJA",
+      "categoria": "Diferencia de cambio",
+      "proveedor": "NUBESOFT S.A.",
+      "comprobante": "FA 0005-00018283",
+      "detalle": "USD 1461.68: registrada a 1449.03 y pagada el 16/11/2026 a 1429.33 (BNA vendedor). Ganancia de $28.795,10",
+      "accion": "Registrar la diferencia de cambio",
+      "fila_libro": null,
+      "archivo": ""
+    },
+    {
+      "severidad": "BAJA",
+      "categoria": "Retención sin comprobante indicado",
+      "proveedor": "CLIMATIZACIÓN INTEGRAL S.R.L.",
+      "comprobante": "FA 0002-00020644",
+      "detalle": "Certificado 05287-00095148: se asignó porque su base es igual al neto",
+      "accion": "Completar el comprobante en el certificado",
+      "fila_libro": null,
+      "archivo": ""
+    },
+    {
+      "severidad": "BAJA",
+      "categoria": "Retención sin comprobante indicado",
+      "proveedor": "CLIMATIZACIÓN INTEGRAL S.R.L.",
+      "comprobante": "FA 0002-00020644",
+      "detalle": "Certificado 07029-00042667: se asignó porque su base es igual al neto",
+      "accion": "Completar el comprobante en el certificado",
+      "fila_libro": null,
+      "archivo": ""
+    }
+  ]
+}

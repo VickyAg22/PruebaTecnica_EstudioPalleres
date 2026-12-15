@@ -14,3 +14,6 @@ FECHA_CORTE = date(2026, 11, 30)
 
 # Diferencia máxima que se atribuye a redondeo.
 TOLERANCIA = "0.05"
+
+# Diferencia máxima entre un pago y la deuda que se atribuye a redondeo.
+REDONDEO_PAGO = "1.00"

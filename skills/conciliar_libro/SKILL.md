@@ -10,6 +10,8 @@ produce: cruces_libro, hallazgos_libro, ajustes_libro
    - mismo CUIT, tipo y número;
    - mismo tipo, número y total, con el CUIT vacío o mal cargado;
    - mismo CUIT, tipo, total y número final, con otro punto de venta.
+   Si un registro tiene varios comprobantes posibles, o dos registros compiten por el mismo,
+   no elige: informa los candidatos.
 2. Compara fecha e importes. Las facturas en dólares se pasan a pesos con el tipo de cambio
    de la factura o, si no lo trae, con el BNA vendedor del último día hábil.
 3. Informa lo que sobra de cada lado: registros repetidos o sin comprobante, y comprobantes

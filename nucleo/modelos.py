@@ -138,3 +138,51 @@ class Ajuste:
     total: Decimal = Decimal("0")
     a_confirmar: bool = False
     fila_libro: int | None = None
+
+
+@dataclass
+class Cancelacion:
+    fecha: date
+    medio: str                  # PAGO | RETENCION | NOTA DE CREDITO | REDONDEO
+    importe: Decimal            # en la moneda de la deuda
+    detalle: str
+    fila_banco: int | None = None
+
+
+@dataclass
+class Deuda:
+    origen: str                 # OCTUBRE | NOVIEMBRE | DICIEMBRE
+    proveedor: str
+    cuit: str
+    tipo: str
+    numero: str
+    fecha: date
+    moneda: str
+    total: Decimal              # en su moneda; en octubre, el saldo al 31/10
+    tc: Decimal = Decimal("1")  # tipo de cambio con que se registró
+    neto: Decimal | None = None
+    nota: str = ""
+    cancelaciones: list[Cancelacion] = field(default_factory=list)
+
+    def saldo(self, hasta: date | None = None) -> Decimal:
+        return self.total - sum((c.importe for c in self.cancelaciones
+                                 if hasta is None or c.fecha <= hasta), Decimal("0"))
+
+    def en_pesos(self, v: Decimal) -> Decimal:
+        return (v * self.tc).quantize(Decimal("0.01"))
+
+
+@dataclass
+class Pago:
+    """Salida de dinero que es, o podría ser, un pago a proveedor."""
+    movimiento: Movimiento
+    cuit: str
+    proveedor: str
+    estado: str = ""            # ASIGNADO | RECHAZADO | POSIBLE_DUPLICADO |
+    #                             SIN_ASIGNAR | SIN_IDENTIFICAR
+    criterio: str = ""
+    deudas: list[Deuda] = field(default_factory=list)
+
+    @property
+    def importe(self):
+        return -self.movimiento.importe

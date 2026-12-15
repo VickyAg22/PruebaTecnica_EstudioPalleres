@@ -19,7 +19,8 @@ class Cruce:
     registro: RegistroLibro | None
     comprobante: Comprobante | None
     estado: str      # COINCIDE | CON_DIFERENCIAS | DUPLICADO_EN_LIBRO |
-    #                  SIN_COMPROBANTE | COMPROBANTE_ILEGIBLE | NO_REGISTRADO
+    #                  SIN_COMPROBANTE | COMPROBANTE_ILEGIBLE |
+    #                  VARIOS_POSIBLES | NO_REGISTRADO
     cuit: str        # el correcto: del comprobante si lo hay
     en_pesos: dict | None = None
 
@@ -60,7 +61,7 @@ def _digitos_distintos(a, b):
 
 
 def emparejar(libro, comprobantes, cotizaciones):
-    """Devuelve (pares, repetidos, sin_par, sobrantes)."""
+    """Devuelve (pares, repetidos, dudosos, sin_par, sobrantes)."""
     libres = [c for c in comprobantes if c.estado in (Estado.VALIDO, Estado.FUERA_DE_PERIODO)]
     pares, repetidos, vistos, quedan = [], [], {}, []
     for r in libro:
@@ -83,19 +84,32 @@ def emparejar(libro, comprobantes, cotizaciones):
         and total(c, r) == r.total,
     ]
     for criterio in criterios:
-        for r in list(quedan):
-            candidatos = [c for c in libres if criterio(r, c)]
-            if len(candidatos) == 1:          # si hay dudas, no se elige
-                pares.append((r, candidatos[0]))
+        # Solo se empareja si no hay dudas de ningún lado: un registro con un
+        # único comprobante posible, que a su vez no sirva para otro registro.
+        posibles = [(r, c) for r in quedan for c in libres if criterio(r, c)]
+        por_registro = Counter(r.fila for r, _ in posibles)
+        por_comprobante = Counter(id(c) for _, c in posibles)
+        for r, c in posibles:
+            if por_registro[r.fila] == por_comprobante[id(c)] == 1:
+                pares.append((r, c))
                 quedan.remove(r)
-                libres.remove(candidatos[0])
-    return pares, repetidos, quedan, libres
+                libres.remove(c)
+
+    dudosos = []
+    for r in quedan:
+        candidatos = [c for c in libres if any(criterio(r, c) for criterio in criterios)]
+        if candidatos:
+            dudosos.append((r, candidatos))
+    en_duda = {id(c) for _, cs in dudosos for c in cs}
+    filas_en_duda = {r.fila for r, _ in dudosos}
+    return (pares, repetidos, dudosos, [r for r in quedan if r.fila not in filas_en_duda],
+            [c for c in libres if id(c) not in en_duda])
 
 
 def ejecutar(contexto) -> Resultado:
     libro, comprobantes = contexto["libro"], contexto["comprobantes"]
     proveedores, cotizaciones = contexto["proveedores"], contexto["cotizaciones"]
-    pares, repetidos, sin_par, sobrantes = emparejar(libro, comprobantes, cotizaciones)
+    pares, repetidos, dudosos, sin_par, sobrantes = emparejar(libro, comprobantes, cotizaciones)
     cruces, hallazgos, ajustes = [], [], []
 
     def nombre(cuit, alternativa):
@@ -177,6 +191,13 @@ def ejecutar(contexto) -> Resultado:
                f"Repite la fila {original.fila}", "Eliminar un registro")
         ajustar(r, None, "Registro repetido", {k: -getattr(r, k) for k in CAMPOS})
         cruces.append(Cruce(r, None, "DUPLICADO_EN_LIBRO", r.cuit))
+
+    for r, candidatos in dudosos:
+        anotar("ALTA", "Varios comprobantes posibles", r, None,
+               "Podría corresponder a: " + ", ".join(
+                   f"{c.tipo} {c.numero} ({c.archivo})" for c in candidatos),
+               "Elegir el comprobante correcto y corregir el libro")
+        cruces.append(Cruce(r, None, "VARIOS_POSIBLES", r.cuit))
 
     # El nombre de un archivo dañado es solo una pista: no prueba su contenido.
     ilegibles = [c for c in comprobantes if c.estado == Estado.ILEGIBLE]

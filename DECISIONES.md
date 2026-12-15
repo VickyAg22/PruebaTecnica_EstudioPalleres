@@ -1,6 +1,6 @@
 # Decisiones
 
-> En construcción: están listos la lectura de los datos y el cruce entre el libro y los comprobantes.
+> En construcción: falta generar el Excel.
 
 ## Cómo correrlo
 
@@ -30,10 +30,20 @@ Tests: `.venv/bin/python -m pytest` (en Windows, `.venv\Scripts\python -m pytest
 - **Moneda extranjera.** Se usa el tipo de cambio de la factura. Si no lo trae, el BNA vendedor del último día hábil. Para euros no hay cotización en los datos: se toma la anotada en el libro y se avisa que falta verificarla.
 
 ### Cruce entre el libro y los comprobantes
-- **Se busca de la coincidencia más fuerte a la más débil:** CUIT, tipo y número; después, CUIT mal cargado; después, punto de venta mal cargado. En las dos últimas el total tiene que ser igual. Si hay más de un candidato, no se elige ninguno.
+- **Se busca de la coincidencia más fuerte a la más débil:** CUIT, tipo y número; después, CUIT mal cargado; después, punto de venta mal cargado. En las dos últimas el total tiene que ser igual. Si un registro tiene varios comprobantes posibles, o dos registros compiten por el mismo, no se elige: se informan los candidatos. Una pareja equivocada es peor que un pendiente, porque nadie la revisaría.
 - **Diferencias de hasta $0,05** se consideran redondeo: se informan, pero no se ajustan.
 - **Los ajustes dudosos van separados** de los firmes, para que no entren al cierre sin que alguien los mire.
 - **Controles que detienen el proceso:** el libro tiene que sumar el total impreso y el saldo del banco tiene que cerrar en cada movimiento.
+
+### Cruce de pagos
+- **Los pagos se asignan del criterio más seguro al menos seguro:** referencia e importe; importe de una sola factura; suma de varias facturas; pago parcial con referencia; cheque por importe único. Después de cada asignación se vuelve a empezar, para que siempre gane el más seguro.
+- **Si hay más de una opción, no se asigna.** Un pago parcial sin referencia tampoco.
+- **Los cheques quedan marcados para verificar,** porque el banco no informa el beneficiario.
+- **Retenciones y notas de crédito** reducen la deuda en la fecha en que ocurrieron. Los certificados de Climatización Integral no dicen la factura: se asignaron porque la base es igual al neto.
+- **Diferencias de pago de hasta $1** se consideran redondeo.
+- **La deuda usa el importe del comprobante,** no el del libro. Sin comprobante legible, usa el del libro y lo aclara.
+- **Los saldos a favor no se restan del total pendiente:** se informan aparte.
+- **Diferencia de cambio:** las facturas en dólares pagadas en dólares se valúan al BNA vendedor del día del pago. Es informativa y la confirma el contador.
 
 ### Lectura de comprobantes
 - **El nombre del archivo no se usa como dato.** Hay archivos con el nombre de otro proveedor.

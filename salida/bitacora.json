@@ -1,7 +1,7 @@
 [
   {
     "skill": "leer_comprobantes",
-    "segundos": 42.7,
+    "segundos": 43.1,
     "resumen": "66 archivos, 67 comprobantes: 60 VALIDO, 2 FUERA_DE_PERIODO, 2 DUPLICADO, 1 AJENO, 1 NO_FISCAL, 1 ILEGIBLE",
     "avisos": [
       "Factura A 0004-00022981.pdf: el PDF está dañado y no se puede abrir: pedir una copia al proveedor",
@@ -37,6 +37,23 @@
       "[MEDIA] Fuera de período - MANTENIMIENTO EDILICIO SUR S.R.L. FA 0005-00001719: Emitido el 28/10/2026 y registrado en el mes de cierre",
       "[MEDIA] Número incorrecto - TRANSPORTES DEL LITORAL S.A. FA 0002-00019672: El libro tiene 0003-00019672; el comprobante, 0002-00019672",
       "[MEDIA] Tipo de cambio sin verificar - INSTRUMENTAL EUROPEO S.A. FA 0003-00023154: Factura por EUR 22597.96. Se usó el tipo de cambio anotado en el libro, 1637.65, pero la hoja Cotizaciones no tiene EUR"
+    ],
+    "errores": []
+  },
+  {
+    "skill": "conciliar_pagos",
+    "segundos": 0.0,
+    "resumen": "81 ASIGNADO, 2 SIN_IDENTIFICAR, 1 RECHAZADO, 1 POSIBLE_DUPLICADO; pendiente al 30/11: $106.844.848,55, al final: $10.007.682,62",
+    "avisos": [
+      "[ALTA] Pagada sin comprobante - CONSULTORA DELTA S.A. FA 0001-00023431: Se pagaron $918.618,69 sin tener la factura",
+      "[ALTA] Pago sin identificar - Desconocido : TRF INMEDIATA CUIT 30628599205, 17/11/2026, $696.406,00 (banco, fila 890). El CUIT no es de ningún proveedor registrado",
+      "[ALTA] Pago sin identificar - Desconocido : CHEQUE CLEARING N° 18022617, 04/12/2026, $258.676,00 (banco, fila 1777)",
+      "[ALTA] Posible pago duplicado - MANTENIMIENTO EDILICIO SUR S.R.L. FA 0003-00009693: TRF INMEDIATA CUIT 30713982471, 21/12/2026, $1.482.310,55 (banco, fila 2461). Igual al pago del 15/12/2026",
+      "[ALTA] Saldo a favor - ENVASES LITORAL S.A. FA 0004-00022557: Se pagó completa y después llegó una nota de crédito: quedan $537.611,37 a favor",
+      "[ALTA] Transferencia rechazada - TELECOMUNICACIONES PAMPA S.A. FA 0003-00014425: $2.065.733,67 salió el 30/11/2026 y volvió el 01/12/2026",
+      "[MEDIA] Cheque asignado por importe - DISTRIBUIDORA ELÉCTRICA NORTE S.A. FA 0003-00015563: CHEQUE CLEARING N° 86123753, 16/11/2026, $1.878.460,85 (banco, fila 795)",
+      "[MEDIA] Cheque asignado por importe - INSUMOS AGRO PAMPA S.A. FA 0001-00015785: CHEQUE CLEARING N° 67980746, 04/12/2026, $1.917.992,75 (banco, fila 1805)",
+      "[MEDIA] Pago anterior a la factura - ALQUILERES INDUSTRIALES OESTE S.A. FA 0004-00016824: DEB. TRANSF ALQUILERES IND. OE OP-5742, 11/11/2026, $3.681.949,09 (banco, fila 545). La factura es del 18/11/2026"
     ],
     "errores": []
   }
