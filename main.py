@@ -34,7 +34,7 @@ def main():
 
     config.SALIDA.mkdir(exist_ok=True)
     Orquestador(RAIZ / "skills", config.SALIDA).correr(
-        {"carpeta_facturas": config.DATOS / "facturas"})
+        {"carpeta_datos": config.DATOS, "carpeta_facturas": config.DATOS / "facturas"})
 
 
 if __name__ == "__main__":

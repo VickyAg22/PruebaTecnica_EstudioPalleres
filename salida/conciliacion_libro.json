@@ -1,0 +1,224 @@
+{
+  "hallazgos": [
+    {
+      "severidad": "ALTA",
+      "categoria": "IVA mal computado",
+      "proveedor": "QUÍMICA DEL PLATA S.R.L.",
+      "comprobante": "FB 0004-00007535",
+      "detalle": "Factura B: no discrimina IVA, pero el libro computa $165.095,23 como crédito fiscal",
+      "accion": "Pasar el importe completo a no gravado y quitar el crédito fiscal",
+      "fila_libro": 22,
+      "archivo": "quimica_fact_7535.pdf"
+    },
+    {
+      "severidad": "ALTA",
+      "categoria": "Importe distinto",
+      "proveedor": "SEGURIDAD INTEGRAL S.A.",
+      "comprobante": "FA 0005-00023516",
+      "detalle": "total: libro $1.736.775,51, comprobante $1.376.775,51",
+      "accion": "Corregir el importe en el libro",
+      "fila_libro": 37,
+      "archivo": "seguridad integral nov.pdf"
+    },
+    {
+      "severidad": "ALTA",
+      "categoria": "No registrado",
+      "proveedor": "LIMPIEZA TOTAL S.R.L.",
+      "comprobante": "FA 0001-00015880",
+      "detalle": "Comprobante del 30/11/2026 por $151.181,03 que no está en el libro",
+      "accion": "Registrarlo en el mes de cierre",
+      "fila_libro": null,
+      "archivo": "limpieza_total_11-2026.pdf"
+    },
+    {
+      "severidad": "ALTA",
+      "categoria": "Percepción omitida",
+      "proveedor": "ENVASES LITORAL S.A.",
+      "comprobante": "FA 0003-00012605",
+      "detalle": "El comprobante tiene percepciones por $21.762,40; el libro, $0,00",
+      "accion": "Registrar la percepción",
+      "fila_libro": 58,
+      "archivo": "envases_fact_12605.pdf"
+    },
+    {
+      "severidad": "ALTA",
+      "categoria": "Registrado dos veces",
+      "proveedor": "ALQUILERES INDUSTRIALES OESTE S.A.",
+      "comprobante": "FA 0003-00021242",
+      "detalle": "Repite la fila 43",
+      "accion": "Eliminar un registro",
+      "fila_libro": 44,
+      "archivo": ""
+    },
+    {
+      "severidad": "ALTA",
+      "categoria": "Sin comprobante",
+      "proveedor": "CONSULTORA DELTA S.A.",
+      "comprobante": "FA 0001-00023431",
+      "detalle": "Registrado por $918.618,69 sin comprobante que lo respalde",
+      "accion": "Pedir el comprobante; sin él no corresponde computar el crédito fiscal",
+      "fila_libro": 34,
+      "archivo": ""
+    },
+    {
+      "severidad": "MEDIA",
+      "categoria": "CUIT incorrecto",
+      "proveedor": "LABORATORIO DE CALIDAD AUSTRAL S.A.",
+      "comprobante": "FA 0004-00002744",
+      "detalle": "El libro tiene 30606682760; el comprobante, 30603682760",
+      "accion": "Corregir el CUIT en el libro",
+      "fila_libro": 62,
+      "archivo": "Factura A 0004-00002744.pdf"
+    },
+    {
+      "severidad": "MEDIA",
+      "categoria": "CUIT incorrecto",
+      "proveedor": "TELECOMUNICACIONES PAMPA S.A.",
+      "comprobante": "FA 0002-00011530",
+      "detalle": "El libro tiene el CUIT vacío; el comprobante, 30742636115",
+      "accion": "Corregir el CUIT en el libro",
+      "fila_libro": 35,
+      "archivo": "Factura A 0002-00011530.pdf"
+    },
+    {
+      "severidad": "MEDIA",
+      "categoria": "Comprobante ilegible",
+      "proveedor": "MANTENIMIENTO EDILICIO SUR S.R.L.",
+      "comprobante": "FA 0004-00022981",
+      "detalle": "Por el nombre parece ser 'Factura A 0004-00022981.pdf', pero el archivo está dañado",
+      "accion": "Pedir una copia al proveedor y verificar los importes",
+      "fila_libro": 32,
+      "archivo": "Factura A 0004-00022981.pdf"
+    },
+    {
+      "severidad": "MEDIA",
+      "categoria": "Comprobante mal sumado",
+      "proveedor": "SERVICIOS INFORMÁTICOS PATAGONIA S.A.",
+      "comprobante": "FA 0001-00008951",
+      "detalle": "El comprobante dice $1.063.020,91, pero sus importes suman $1.062.920,91",
+      "accion": "Pedir al proveedor que lo corrija",
+      "fila_libro": 42,
+      "archivo": "servicios_fact_8951.pdf"
+    },
+    {
+      "severidad": "MEDIA",
+      "categoria": "Fuera de período",
+      "proveedor": "MANTENIMIENTO EDILICIO SUR S.R.L.",
+      "comprobante": "FA 0005-00001719",
+      "detalle": "Emitido el 28/10/2026 y registrado en el mes de cierre",
+      "accion": "Confirmar si corresponde registrarlo en este mes (por ejemplo, si llegó tarde)",
+      "fila_libro": 6,
+      "archivo": "mantenimiento_edilicio_sur_1719.pdf"
+    },
+    {
+      "severidad": "MEDIA",
+      "categoria": "Número incorrecto",
+      "proveedor": "TRANSPORTES DEL LITORAL S.A.",
+      "comprobante": "FA 0002-00019672",
+      "detalle": "El libro tiene 0003-00019672; el comprobante, 0002-00019672",
+      "accion": "Corregir el punto de venta en el libro",
+      "fila_libro": 21,
+      "archivo": "TDL_0002_00019672.pdf"
+    },
+    {
+      "severidad": "MEDIA",
+      "categoria": "Tipo de cambio sin verificar",
+      "proveedor": "INSTRUMENTAL EUROPEO S.A.",
+      "comprobante": "FA 0003-00023154",
+      "detalle": "Factura por EUR 22597.96. Se usó el tipo de cambio anotado en el libro, 1637.65, pero la hoja Cotizaciones no tiene EUR",
+      "accion": "Verificar la cotización con una fuente oficial",
+      "fila_libro": 67,
+      "archivo": "instrumental_fact_23154.pdf"
+    },
+    {
+      "severidad": "BAJA",
+      "categoria": "Redondeo",
+      "proveedor": "CATERING OESTE S.R.L.",
+      "comprobante": "FA 0005-00005345",
+      "detalle": "Diferencia de $0,02 en el total",
+      "accion": "Ninguna",
+      "fila_libro": 41,
+      "archivo": "catering_oeste_5345.pdf"
+    }
+  ],
+  "ajustes": [
+    {
+      "proveedor": "QUÍMICA DEL PLATA S.R.L.",
+      "cuit": "30596381821",
+      "comprobante": "FB 0004-00007535",
+      "motivo": "IVA mal computado",
+      "neto": "-786167.79",
+      "no_gravado": "951263.02",
+      "iva": "-165095.23",
+      "percepciones": "0",
+      "total": "0",
+      "a_confirmar": false,
+      "fila_libro": 22
+    },
+    {
+      "proveedor": "SEGURIDAD INTEGRAL S.A.",
+      "cuit": "30752002499",
+      "comprobante": "FA 0005-00023516",
+      "motivo": "Importe distinto",
+      "neto": "0",
+      "no_gravado": "0",
+      "iva": "0",
+      "percepciones": "0",
+      "total": "-360000.00",
+      "a_confirmar": false,
+      "fila_libro": 37
+    },
+    {
+      "proveedor": "SERVICIOS INFORMÁTICOS PATAGONIA S.A.",
+      "cuit": "30784472555",
+      "comprobante": "FA 0001-00008951",
+      "motivo": "Total mal sumado por el proveedor",
+      "neto": "0",
+      "no_gravado": "0",
+      "iva": "0",
+      "percepciones": "0",
+      "total": "-100.00",
+      "a_confirmar": true,
+      "fila_libro": 42
+    },
+    {
+      "proveedor": "ENVASES LITORAL S.A.",
+      "cuit": "30650879120",
+      "comprobante": "FA 0003-00012605",
+      "motivo": "Percepción omitida",
+      "neto": "0",
+      "no_gravado": "0",
+      "iva": "0",
+      "percepciones": "21762.40",
+      "total": "21762.40",
+      "a_confirmar": false,
+      "fila_libro": 58
+    },
+    {
+      "proveedor": "ALQUILERES INDUSTRIALES OESTE S.A.",
+      "cuit": "30547274289",
+      "comprobante": "FA 0003-00021242",
+      "motivo": "Registro repetido",
+      "neto": "-462847.98",
+      "no_gravado": "0",
+      "iva": "-97198.08",
+      "percepciones": "0",
+      "total": "-560046.06",
+      "a_confirmar": false,
+      "fila_libro": 44
+    },
+    {
+      "proveedor": "LIMPIEZA TOTAL S.R.L.",
+      "cuit": "30683815027",
+      "comprobante": "FA 0001-00015880",
+      "motivo": "Comprobante no registrado",
+      "neto": "124943.00",
+      "no_gravado": "0.00",
+      "iva": "26238.03",
+      "percepciones": "0.00",
+      "total": "151181.03",
+      "a_confirmar": false,
+      "fila_libro": null
+    }
+  ]
+}

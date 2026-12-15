@@ -9,5 +9,35 @@
       "servicios_fact_8951.pdf: El comprobante no cierra: componentes 1062920.91, total 1063020.91"
     ],
     "errores": []
+  },
+  {
+    "skill": "leer_planillas",
+    "segundos": 0.2,
+    "resumen": "63 registros del libro, 32 pendientes de octubre, 2902 movimientos bancarios, 8 retenciones",
+    "avisos": [
+      "Libro fila 24: Fecha '11/05/2026' cargada como mes/día: se tomó 05/11/2026"
+    ],
+    "errores": []
+  },
+  {
+    "skill": "conciliar_libro",
+    "segundos": 0.0,
+    "resumen": "50 COINCIDE, 10 CON_DIFERENCIAS, 1 DUPLICADO_EN_LIBRO, 1 COMPROBANTE_ILEGIBLE, 1 SIN_COMPROBANTE, 1 NO_REGISTRADO; 14 hallazgos",
+    "avisos": [
+      "[ALTA] IVA mal computado - QUÍMICA DEL PLATA S.R.L. FB 0004-00007535: Factura B: no discrimina IVA, pero el libro computa $165.095,23 como crédito fiscal",
+      "[ALTA] Importe distinto - SEGURIDAD INTEGRAL S.A. FA 0005-00023516: total: libro $1.736.775,51, comprobante $1.376.775,51",
+      "[ALTA] No registrado - LIMPIEZA TOTAL S.R.L. FA 0001-00015880: Comprobante del 30/11/2026 por $151.181,03 que no está en el libro",
+      "[ALTA] Percepción omitida - ENVASES LITORAL S.A. FA 0003-00012605: El comprobante tiene percepciones por $21.762,40; el libro, $0,00",
+      "[ALTA] Registrado dos veces - ALQUILERES INDUSTRIALES OESTE S.A. FA 0003-00021242: Repite la fila 43",
+      "[ALTA] Sin comprobante - CONSULTORA DELTA S.A. FA 0001-00023431: Registrado por $918.618,69 sin comprobante que lo respalde",
+      "[MEDIA] CUIT incorrecto - LABORATORIO DE CALIDAD AUSTRAL S.A. FA 0004-00002744: El libro tiene 30606682760; el comprobante, 30603682760",
+      "[MEDIA] CUIT incorrecto - TELECOMUNICACIONES PAMPA S.A. FA 0002-00011530: El libro tiene el CUIT vacío; el comprobante, 30742636115",
+      "[MEDIA] Comprobante ilegible - MANTENIMIENTO EDILICIO SUR S.R.L. FA 0004-00022981: Por el nombre parece ser 'Factura A 0004-00022981.pdf', pero el archivo está dañado",
+      "[MEDIA] Comprobante mal sumado - SERVICIOS INFORMÁTICOS PATAGONIA S.A. FA 0001-00008951: El comprobante dice $1.063.020,91, pero sus importes suman $1.062.920,91",
+      "[MEDIA] Fuera de período - MANTENIMIENTO EDILICIO SUR S.R.L. FA 0005-00001719: Emitido el 28/10/2026 y registrado en el mes de cierre",
+      "[MEDIA] Número incorrecto - TRANSPORTES DEL LITORAL S.A. FA 0002-00019672: El libro tiene 0003-00019672; el comprobante, 0002-00019672",
+      "[MEDIA] Tipo de cambio sin verificar - INSTRUMENTAL EUROPEO S.A. FA 0003-00023154: Factura por EUR 22597.96. Se usó el tipo de cambio anotado en el libro, 1637.65, pero la hoja Cotizaciones no tiene EUR"
+    ],
+    "errores": []
   }
 ]

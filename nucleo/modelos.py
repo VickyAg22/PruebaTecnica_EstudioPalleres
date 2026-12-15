@@ -54,3 +54,87 @@ class Comprobante:
                 return {k: plano(x) for k, x in v.items()}
             return v
         return {k: plano(v) for k, v in asdict(self).items()}
+
+
+@dataclass
+class RegistroLibro:
+    fila: int                   # fila de la hoja Noviembre, para ubicarla
+    fecha: date
+    tipo: str
+    numero: str
+    cuit: str                   # vacío si falta en el libro
+    proveedor: str
+    neto: Decimal
+    no_gravado: Decimal
+    iva: Decimal
+    percepciones: Decimal
+    total: Decimal
+    observaciones: str = ""
+    avisos: list[str] = field(default_factory=list)   # arreglos de formato
+
+
+@dataclass
+class Pendiente:
+    """Factura de octubre impaga al 31/10."""
+    fila: int
+    fecha: date
+    tipo: str
+    numero: str
+    cuit: str
+    proveedor: str
+    total: Decimal
+    pagado: Decimal
+
+    @property
+    def saldo(self):
+        return self.total - self.pagado
+
+
+@dataclass
+class Movimiento:
+    cuenta: str                 # ARS | USD
+    fila: int
+    fecha: date
+    concepto: str
+    referencia: str
+    operacion: str
+    importe: Decimal            # negativo = salida de dinero
+
+
+@dataclass
+class Retencion:
+    fecha: date
+    certificado: str
+    cuit: str
+    impuesto: str
+    base: Decimal
+    importe: Decimal
+    comprobante: str            # vacío si el certificado no lo indica
+
+
+@dataclass
+class Hallazgo:
+    severidad: str              # ALTA | MEDIA | BAJA
+    categoria: str
+    proveedor: str
+    comprobante: str
+    detalle: str
+    accion: str
+    fila_libro: int | None = None
+    archivo: str = ""
+
+
+@dataclass
+class Ajuste:
+    """Lo que hay que sumar al libro para corregirlo."""
+    proveedor: str
+    cuit: str
+    comprobante: str
+    motivo: str
+    neto: Decimal = Decimal("0")
+    no_gravado: Decimal = Decimal("0")
+    iva: Decimal = Decimal("0")
+    percepciones: Decimal = Decimal("0")
+    total: Decimal = Decimal("0")
+    a_confirmar: bool = False
+    fila_libro: int | None = None

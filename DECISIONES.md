@@ -1,6 +1,6 @@
 # Decisiones
 
-> En construcción: está lista la lectura de comprobantes.
+> En construcción: están listos la lectura de los datos y el cruce entre el libro y los comprobantes.
 
 ## Cómo correrlo
 
@@ -23,6 +23,17 @@ Tests: `.venv/bin/python -m pytest` (en Windows, `.venv\Scripts\python -m pytest
 ### Criterios contables
 - **Corte al 30/11/2026.** Los pagos de diciembre no reducen la deuda de noviembre: se muestran aparte, como posteriores al cierre.
 - **Telecomunicaciones Pampa 0003-00014425.** La transferencia del 30/11 fue rechazada y devuelta el 1/12. Se considera pendiente al 30/11, aunque el banco muestre el débito.
+
+- **Mantenimiento Edilicio Sur 0005-00001719.** Es del 28/10 y está registrada en noviembre. Se acepta con observación, porque pudo llegar tarde: el período lo confirma el contador.
+- **Consultora Delta 0001-00023431.** Está registrada y pagada, pero no hay comprobante. No se propone un ajuste: primero hay que pedirlo.
+- **Servicios Informáticos Patagonia 0001-00008951.** El proveedor sumó mal el total, $100 de más. El ajuste queda "a confirmar".
+- **Moneda extranjera.** Se usa el tipo de cambio de la factura. Si no lo trae, el BNA vendedor del último día hábil. Para euros no hay cotización en los datos: se toma la anotada en el libro y se avisa que falta verificarla.
+
+### Cruce entre el libro y los comprobantes
+- **Se busca de la coincidencia más fuerte a la más débil:** CUIT, tipo y número; después, CUIT mal cargado; después, punto de venta mal cargado. En las dos últimas el total tiene que ser igual. Si hay más de un candidato, no se elige ninguno.
+- **Diferencias de hasta $0,05** se consideran redondeo: se informan, pero no se ajustan.
+- **Los ajustes dudosos van separados** de los firmes, para que no entren al cierre sin que alguien los mire.
+- **Controles que detienen el proceso:** el libro tiene que sumar el total impreso y el saldo del banco tiene que cerrar en cada movimiento.
 
 ### Lectura de comprobantes
 - **El nombre del archivo no se usa como dato.** Hay archivos con el nombre de otro proveedor.
