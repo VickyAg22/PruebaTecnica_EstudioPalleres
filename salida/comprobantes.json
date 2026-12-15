@@ -1,0 +1,2046 @@
+[
+  {
+    "archivo": "AgroPampa-15785.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0001-00015785",
+    "fecha": "2026-11-05",
+    "cuit_emisor": "30717163671",
+    "emisor": "INSUMOS AGRO PAMPA S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "1735740.04",
+    "no_gravado": "0",
+    "iva": "182252.71",
+    "iva_por_alicuota": {
+      "10.5": "182252.71"
+    },
+    "percepciones": "0.00",
+    "total": "1917992.75",
+    "cae": "86925358101148",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "EMC-A000500016795.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "comercial",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0005-00016795",
+    "fecha": "2026-11-17",
+    "cuit_emisor": "30762856489",
+    "emisor": "Electro Mayorista Cuyo S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "8204783.04",
+    "no_gravado": "0",
+    "iva": "1723004.44",
+    "iva_por_alicuota": {
+      "21": "1723004.44"
+    },
+    "percepciones": "0",
+    "total": "9927787.48",
+    "cae": "26902605778769",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "FC_0001-00016428.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FC",
+    "numero": "0001-00016428",
+    "fecha": "2026-11-06",
+    "cuit_emisor": "20641672681",
+    "emisor": "FERRARO MARTÍN ALEJANDRO",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "0",
+    "no_gravado": "516463.00",
+    "iva": "0",
+    "iva_por_alicuota": {},
+    "percepciones": "0.00",
+    "total": "516463.00",
+    "cae": "18186240156285",
+    "asociado": "",
+    "renglones": 1,
+    "avisos": [
+      "Comprobante C: no genera crédito fiscal de IVA"
+    ],
+    "revisar": false
+  },
+  {
+    "archivo": "FC_0002-00002674.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "AJENO",
+    "tipo": "FA",
+    "numero": "0002-00002674",
+    "fecha": "2026-11-09",
+    "cuit_emisor": "30596503197",
+    "emisor": "AGENCIA CREATIVA LUMEN S.R.L.",
+    "cuit_receptor": "30501936533",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "275589.98",
+    "no_gravado": "0",
+    "iva": "57873.90",
+    "iva_por_alicuota": {
+      "21": "57873.90"
+    },
+    "percepciones": "0.00",
+    "total": "333463.88",
+    "cae": "33784671615425",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [
+      "Emitido al CUIT 30501936533, que no es el de DISTRIBUIDORA ANDINA S.A."
+    ],
+    "revisar": false
+  },
+  {
+    "archivo": "FC_0002-00022007.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0002-00022007",
+    "fecha": "2026-11-04",
+    "cuit_emisor": "30750305968",
+    "emisor": "COMBUSTIBLES DEL CENTRO S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "1457746.96",
+    "no_gravado": "0",
+    "iva": "306126.86",
+    "iva_por_alicuota": {
+      "21": "306126.86"
+    },
+    "percepciones": "87464.82",
+    "total": "1851338.64",
+    "cae": "36639249411311",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "FC_0003-00010676.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0003-00010676",
+    "fecha": "2026-11-18",
+    "cuit_emisor": "30727965105",
+    "emisor": "MADERERA SAN JORGE S.R.L.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "2490816.93",
+    "no_gravado": "0",
+    "iva": "523071.55",
+    "iva_por_alicuota": {
+      "21": "523071.55"
+    },
+    "percepciones": "0.00",
+    "total": "3013888.48",
+    "cae": "50190333276025",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "FC_0003-00023089.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0003-00023089",
+    "fecha": "2026-11-11",
+    "cuit_emisor": "30680544564",
+    "emisor": "PLÁSTICOS AVELLANEDA S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "2341530.00",
+    "no_gravado": "0",
+    "iva": "491721.30",
+    "iva_por_alicuota": {
+      "21": "491721.30"
+    },
+    "percepciones": "0.00",
+    "total": "2833251.30",
+    "cae": "57405313523111",
+    "asociado": "",
+    "renglones": 4,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "FC_0004-00001505.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0004-00001505",
+    "fecha": "2026-11-03",
+    "cuit_emisor": "30539970005",
+    "emisor": "PAPELERA DEL SUR S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "1120627.99",
+    "no_gravado": "0",
+    "iva": "235331.88",
+    "iva_por_alicuota": {
+      "21": "235331.88"
+    },
+    "percepciones": "0.00",
+    "total": "1355959.87",
+    "cae": "23572342806857",
+    "asociado": "",
+    "renglones": 4,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "FC_0004-00019317.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0004-00019317",
+    "fecha": "2026-11-13",
+    "cuit_emisor": "30530086578",
+    "emisor": "DISTRIBUIDORA ELÉCTRICA NORTE S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "4301445.00",
+    "no_gravado": "0",
+    "iva": "551773.02",
+    "iva_por_alicuota": {
+      "27": "138949.56",
+      "21": "30415.35",
+      "10.5": "382408.11"
+    },
+    "percepciones": "0.00",
+    "total": "4853218.02",
+    "cae": "77807254066602",
+    "asociado": "",
+    "renglones": 5,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "FIR_23502.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "NO_FISCAL",
+    "tipo": "REMITO",
+    "numero": "0002-00023502",
+    "fecha": "2026-11-20",
+    "cuit_emisor": "30686750216",
+    "emisor": "FERRETERÍA INDUSTRIAL ROSARIO S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": null,
+    "no_gravado": null,
+    "iva": null,
+    "iva_por_alicuota": {},
+    "percepciones": null,
+    "total": null,
+    "cae": "",
+    "asociado": "",
+    "renglones": 0,
+    "avisos": [
+      "Remito: no se registra en el libro de compras"
+    ],
+    "revisar": false
+  },
+  {
+    "archivo": "FIR_factura_13556.pdf",
+    "paginas": [
+      1,
+      2
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0001-00013556",
+    "fecha": "2026-11-04",
+    "cuit_emisor": "30686750216",
+    "emisor": "FERRETERÍA INDUSTRIAL ROSARIO S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "1166929.63",
+    "no_gravado": "0",
+    "iva": "245055.22",
+    "iva_por_alicuota": {
+      "21": "245055.22"
+    },
+    "percepciones": "0.00",
+    "total": "1411984.85",
+    "cae": "36346638968982",
+    "asociado": "",
+    "renglones": 30,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "Factura A 0001-00012396.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "ticket",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0001-00012396",
+    "fecha": "2026-11-05",
+    "cuit_emisor": "30750305968",
+    "emisor": "COMBUSTIBLES DEL CENTRO S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "728148.07",
+    "no_gravado": "0",
+    "iva": "152911.09",
+    "iva_por_alicuota": {
+      "21": "152911.09"
+    },
+    "percepciones": "0",
+    "total": "881059.16",
+    "cae": "27018802539115",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "Factura A 0002-00011530.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0002-00011530",
+    "fecha": "2026-11-10",
+    "cuit_emisor": "30742636115",
+    "emisor": "TELECOMUNICACIONES PAMPA S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "363688.05",
+    "no_gravado": "0",
+    "iva": "76374.49",
+    "iva_por_alicuota": {
+      "21": "76374.49"
+    },
+    "percepciones": "0.00",
+    "total": "440062.54",
+    "cae": "14369249212243",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "Factura A 0002-00017845.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0002-00017845",
+    "fecha": "2026-11-18",
+    "cuit_emisor": "30570539696",
+    "emisor": "TEXTIL SUDAMERICANA S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "740943.94",
+    "no_gravado": "0",
+    "iva": "155598.23",
+    "iva_por_alicuota": {
+      "21": "155598.23"
+    },
+    "percepciones": "0.00",
+    "total": "896542.17",
+    "cae": "68949768819717",
+    "asociado": "",
+    "renglones": 5,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "Factura A 0002-00024155.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0002-00024155",
+    "fecha": "2026-11-26",
+    "cuit_emisor": "30570539696",
+    "emisor": "TEXTIL SUDAMERICANA S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "737650.92",
+    "no_gravado": "0",
+    "iva": "154906.69",
+    "iva_por_alicuota": {
+      "21": "154906.69"
+    },
+    "percepciones": "0.00",
+    "total": "892557.61",
+    "cae": "16616317492934",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "Factura A 0003-00001597.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "FUERA_DE_PERIODO",
+    "tipo": "FA",
+    "numero": "0003-00001597",
+    "fecha": "2026-12-01",
+    "cuit_emisor": "30742636115",
+    "emisor": "TELECOMUNICACIONES PAMPA S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "338531.99",
+    "no_gravado": "0",
+    "iva": "71091.72",
+    "iva_por_alicuota": {
+      "21": "71091.72"
+    },
+    "percepciones": "0.00",
+    "total": "409623.71",
+    "cae": "16502459661502",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [
+      "Fecha de emisión 01/12/2026, fuera del mes de cierre"
+    ],
+    "revisar": false
+  },
+  {
+    "archivo": "Factura A 0003-00004072.pdf",
+    "paginas": [
+      1,
+      2
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0003-00004072",
+    "fecha": "2026-11-04",
+    "cuit_emisor": "30570539696",
+    "emisor": "TEXTIL SUDAMERICANA S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "1625696.09",
+    "no_gravado": "0",
+    "iva": "341396.20",
+    "iva_por_alicuota": {
+      "21": "341396.20"
+    },
+    "percepciones": "0.00",
+    "total": "1967092.29",
+    "cae": "80215212070354",
+    "asociado": "",
+    "renglones": 35,
+    "avisos": [
+      "Las hojas venían desordenadas"
+    ],
+    "revisar": false
+  },
+  {
+    "archivo": "Factura A 0003-00009693.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0003-00009693",
+    "fecha": "2026-11-17",
+    "cuit_emisor": "30713982471",
+    "emisor": "MANTENIMIENTO EDILICIO SUR S.R.L.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "1225050.04",
+    "no_gravado": "0",
+    "iva": "257260.51",
+    "iva_por_alicuota": {
+      "21": "257260.51"
+    },
+    "percepciones": "0.00",
+    "total": "1482310.55",
+    "cae": "33692010473168",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "Factura A 0003-00014425.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0003-00014425",
+    "fecha": "2026-11-19",
+    "cuit_emisor": "30742636115",
+    "emisor": "TELECOMUNICACIONES PAMPA S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "1707217.91",
+    "no_gravado": "0",
+    "iva": "358515.76",
+    "iva_por_alicuota": {
+      "21": "358515.76"
+    },
+    "percepciones": "0.00",
+    "total": "2065733.67",
+    "cae": "63711099479934",
+    "asociado": "",
+    "renglones": 4,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "Factura A 0004-00002744.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0004-00002744",
+    "fecha": "2026-11-24",
+    "cuit_emisor": "30603682760",
+    "emisor": "LABORATORIO DE CALIDAD AUSTRAL S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "779091.04",
+    "no_gravado": "0",
+    "iva": "163609.12",
+    "iva_por_alicuota": {
+      "21": "163609.12"
+    },
+    "percepciones": "0.00",
+    "total": "942700.16",
+    "cae": "59540479250962",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "Factura A 0004-00016662.pdf",
+    "paginas": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0004-00016662",
+    "fecha": "2026-11-19",
+    "cuit_emisor": "30686750216",
+    "emisor": "FERRETERÍA INDUSTRIAL ROSARIO S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "4819206.38",
+    "no_gravado": "0",
+    "iva": "1012033.36",
+    "iva_por_alicuota": {
+      "21": "1012033.36"
+    },
+    "percepciones": "0.00",
+    "total": "5831239.74",
+    "cae": "99448883377521",
+    "asociado": "",
+    "renglones": 180,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "Factura A 0004-00022981.pdf",
+    "paginas": [],
+    "metodo": "",
+    "formato": "",
+    "estado": "ILEGIBLE",
+    "tipo": "",
+    "numero": "",
+    "fecha": null,
+    "cuit_emisor": "",
+    "emisor": "",
+    "cuit_receptor": "",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": null,
+    "no_gravado": null,
+    "iva": null,
+    "iva_por_alicuota": {},
+    "percepciones": null,
+    "total": null,
+    "cae": "",
+    "asociado": "",
+    "renglones": 0,
+    "avisos": [
+      "el PDF está dañado y no se puede abrir: pedir una copia al proveedor"
+    ],
+    "revisar": true
+  },
+  {
+    "archivo": "Factura A 0004-00024738.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0004-00024738",
+    "fecha": "2026-11-24",
+    "cuit_emisor": "30596503197",
+    "emisor": "AGENCIA CREATIVA LUMEN S.R.L.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "782660.08",
+    "no_gravado": "0",
+    "iva": "164358.62",
+    "iva_por_alicuota": {
+      "21": "164358.62"
+    },
+    "percepciones": "0.00",
+    "total": "947018.70",
+    "cae": "11478211648105",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "Factura A 0005-00004644.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0005-00004644",
+    "fecha": "2026-11-04",
+    "cuit_emisor": "30584393795",
+    "emisor": "CLIMATIZACIÓN INTEGRAL S.R.L.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "524645.99",
+    "no_gravado": "0",
+    "iva": "110175.66",
+    "iva_por_alicuota": {
+      "21": "110175.66"
+    },
+    "percepciones": "0.00",
+    "total": "634821.65",
+    "cae": "86492612190172",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "IMG_20261125_112339.jpg",
+    "paginas": [
+      1
+    ],
+    "metodo": "ocr",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0001-00013361",
+    "fecha": "2026-11-25",
+    "cuit_emisor": "30596503197",
+    "emisor": "AGENCIA CREATIVA LUMEN S.R.L.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "145793.08",
+    "no_gravado": "0",
+    "iva": "30616.55",
+    "iva_por_alicuota": {
+      "21": "30616.55"
+    },
+    "percepciones": "0.00",
+    "total": "176409.63",
+    "cae": "44449407275275",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "SI_12763.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "ND A",
+    "numero": "0002-00012763",
+    "fecha": "2026-11-25",
+    "cuit_emisor": "30752002499",
+    "emisor": "SEGURIDAD INTEGRAL S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "51677.00",
+    "no_gravado": "0",
+    "iva": "10852.17",
+    "iva_por_alicuota": {
+      "21": "10852.17"
+    },
+    "percepciones": "0.00",
+    "total": "62529.17",
+    "cae": "63113524159736",
+    "asociado": "",
+    "renglones": 1,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "TDL_0002_00019672.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0002-00019672",
+    "fecha": "2026-11-05",
+    "cuit_emisor": "30648006923",
+    "emisor": "TRANSPORTES DEL LITORAL S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "787107.99",
+    "no_gravado": "0",
+    "iva": "165292.67",
+    "iva_por_alicuota": {
+      "21": "165292.67"
+    },
+    "percepciones": "0.00",
+    "total": "952400.66",
+    "cae": "89209052600212",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "alquileres_industriales_oeste_16824.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0004-00016824",
+    "fecha": "2026-11-18",
+    "cuit_emisor": "30547274289",
+    "emisor": "ALQUILERES INDUSTRIALES OESTE S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "3042933.13",
+    "no_gravado": "0",
+    "iva": "639015.96",
+    "iva_por_alicuota": {
+      "21": "639015.96"
+    },
+    "percepciones": "0.00",
+    "total": "3681949.09",
+    "cae": "11655017314302",
+    "asociado": "",
+    "renglones": 4,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "alquileres_industriales_oeste_2026-11.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0003-00021242",
+    "fecha": "2026-11-13",
+    "cuit_emisor": "30547274289",
+    "emisor": "ALQUILERES INDUSTRIALES OESTE S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "462847.98",
+    "no_gravado": "0",
+    "iva": "97198.08",
+    "iva_por_alicuota": {
+      "21": "97198.08"
+    },
+    "percepciones": "0.00",
+    "total": "560046.06",
+    "cae": "16135989358485",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "catering_oeste_5345.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0005-00005345",
+    "fecha": "2026-11-12",
+    "cuit_emisor": "30500850559",
+    "emisor": "CATERING OESTE S.R.L.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "699169.20",
+    "no_gravado": "0",
+    "iva": "146825.55",
+    "iva_por_alicuota": {
+      "21": "146825.55"
+    },
+    "percepciones": "0.00",
+    "total": "845994.75",
+    "cae": "23568934325575",
+    "asociado": "",
+    "renglones": 6,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "climatizacion_integral_2026-11.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0002-00020644",
+    "fecha": "2026-11-09",
+    "cuit_emisor": "30584393795",
+    "emisor": "CLIMATIZACIÓN INTEGRAL S.R.L.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "1002018.95",
+    "no_gravado": "0",
+    "iva": "210423.98",
+    "iva_por_alicuota": {
+      "21": "210423.98"
+    },
+    "percepciones": "0.00",
+    "total": "1212442.93",
+    "cae": "44924999093696",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "distribuidora_electrica_norte_2026-11.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0003-00015563",
+    "fecha": "2026-11-06",
+    "cuit_emisor": "30530086578",
+    "emisor": "DISTRIBUIDORA ELÉCTRICA NORTE S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "1552446.98",
+    "no_gravado": "0",
+    "iva": "326013.87",
+    "iva_por_alicuota": {
+      "21": "326013.87"
+    },
+    "percepciones": "0.00",
+    "total": "1878460.85",
+    "cae": "30458061482747",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "envases_fact_12605.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0003-00012605",
+    "fecha": "2026-11-19",
+    "cuit_emisor": "30650879120",
+    "emisor": "ENVASES LITORAL S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "870496.02",
+    "no_gravado": "0",
+    "iva": "182804.17",
+    "iva_por_alicuota": {
+      "21": "182804.17"
+    },
+    "percepciones": "21762.40",
+    "total": "1075062.59",
+    "cae": "25123172329141",
+    "asociado": "",
+    "renglones": 4,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "envases_fact_22557.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "comercial",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0004-00022557",
+    "fecha": "2026-11-05",
+    "cuit_emisor": "30650879120",
+    "emisor": "Envases Litoral S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "1481023.07",
+    "no_gravado": "0",
+    "iva": "311014.84",
+    "iva_por_alicuota": {
+      "21": "311014.84"
+    },
+    "percepciones": "0",
+    "total": "1792037.91",
+    "cae": "58029172087787",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "envases_litoral_10418.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "NC A",
+    "numero": "0004-00010418",
+    "fecha": "2026-11-18",
+    "cuit_emisor": "30650879120",
+    "emisor": "ENVASES LITORAL S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "444306.92",
+    "no_gravado": "0",
+    "iva": "93304.45",
+    "iva_por_alicuota": {
+      "21": "93304.45"
+    },
+    "percepciones": "0.00",
+    "total": "537611.37",
+    "cae": "70482282567822",
+    "asociado": "0004-00022557",
+    "renglones": 1,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "ferreteria_fact_18705.pdf",
+    "paginas": [
+      1,
+      2,
+      3
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0003-00018705",
+    "fecha": "2026-11-17",
+    "cuit_emisor": "30686750216",
+    "emisor": "FERRETERÍA INDUSTRIAL ROSARIO S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "2257477.61",
+    "no_gravado": "0",
+    "iva": "474070.31",
+    "iva_por_alicuota": {
+      "21": "474070.31"
+    },
+    "percepciones": "0.00",
+    "total": "2731547.92",
+    "cae": "60193964020202",
+    "asociado": "",
+    "renglones": 45,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "grafica_fact_12335.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0004-00012335",
+    "fecha": "2026-11-13",
+    "cuit_emisor": "30619667206",
+    "emisor": "GRÁFICA MODERNA S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "1278698.04",
+    "no_gravado": "0",
+    "iva": "268526.59",
+    "iva_por_alicuota": {
+      "21": "268526.59"
+    },
+    "percepciones": "0.00",
+    "total": "1547224.63",
+    "cae": "83945577703438",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "grafica_moderna_10047.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "NC A",
+    "numero": "0001-00010047",
+    "fecha": "2026-11-27",
+    "cuit_emisor": "30619667206",
+    "emisor": "GRÁFICA MODERNA S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "1278698.04",
+    "no_gravado": "0",
+    "iva": "268526.59",
+    "iva_por_alicuota": {
+      "21": "268526.59"
+    },
+    "percepciones": "0.00",
+    "total": "1547224.63",
+    "cae": "15236839699717",
+    "asociado": "0004-00012335",
+    "renglones": 3,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "instrumental_fact_23154.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0003-00023154",
+    "fecha": "2026-11-25",
+    "cuit_emisor": "30621984537",
+    "emisor": "INSTRUMENTAL EUROPEO S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "EUR",
+    "tipo_cambio": null,
+    "neto": "18676.00",
+    "no_gravado": "0",
+    "iva": "3921.96",
+    "iva_por_alicuota": {
+      "21": "3921.96"
+    },
+    "percepciones": "0.00",
+    "total": "22597.96",
+    "cae": "78765369248923",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "limpieza_total_11-2026.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0001-00015880",
+    "fecha": "2026-11-30",
+    "cuit_emisor": "30683815027",
+    "emisor": "LIMPIEZA TOTAL S.R.L.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "124943.00",
+    "no_gravado": "0",
+    "iva": "26238.03",
+    "iva_por_alicuota": {
+      "21": "26238.03"
+    },
+    "percepciones": "0.00",
+    "total": "151181.03",
+    "cae": "56504384084867",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "logistica_rapida_20261110.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0004-00006998",
+    "fecha": "2026-11-10",
+    "cuit_emisor": "30668616308",
+    "emisor": "LOGÍSTICA RÁPIDA S.R.L.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "620519.08",
+    "no_gravado": "0",
+    "iva": "130309.01",
+    "iva_por_alicuota": {
+      "21": "130309.01"
+    },
+    "percepciones": "0.00",
+    "total": "750828.09",
+    "cae": "69923243129986",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "logistica_rapida_22251.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "NC A",
+    "numero": "0004-00022251",
+    "fecha": "2026-11-16",
+    "cuit_emisor": "30668616308",
+    "emisor": "LOGÍSTICA RÁPIDA S.R.L.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "111337.75",
+    "no_gravado": "0",
+    "iva": "23380.93",
+    "iva_por_alicuota": {
+      "21": "23380.93"
+    },
+    "percepciones": "0.00",
+    "total": "134718.68",
+    "cae": "62091504066726",
+    "asociado": "0004-00006998",
+    "renglones": 1,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "maderera_sj_3301.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "NC A",
+    "numero": "0001-00003301",
+    "fecha": "2026-11-04",
+    "cuit_emisor": "30727965105",
+    "emisor": "MADERERA SAN JORGE S.R.L.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "117359.00",
+    "no_gravado": "0",
+    "iva": "24645.39",
+    "iva_por_alicuota": {
+      "21": "24645.39"
+    },
+    "percepciones": "0.00",
+    "total": "142004.39",
+    "cae": "89428773412187",
+    "asociado": "0002-00004411",
+    "renglones": 1,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "mantenimiento_edilicio_sur_1719.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "FUERA_DE_PERIODO",
+    "tipo": "FA",
+    "numero": "0005-00001719",
+    "fecha": "2026-10-28",
+    "cuit_emisor": "30713982471",
+    "emisor": "MANTENIMIENTO EDILICIO SUR S.R.L.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "500519.97",
+    "no_gravado": "0",
+    "iva": "105109.19",
+    "iva_por_alicuota": {
+      "21": "105109.19"
+    },
+    "percepciones": "0.00",
+    "total": "605629.16",
+    "cae": "28903518643221",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [
+      "Fecha de emisión 28/10/2026, fuera del mes de cierre"
+    ],
+    "revisar": false
+  },
+  {
+    "archivo": "nubesoft_invoice_18283.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0005-00018283",
+    "fecha": "2026-11-09",
+    "cuit_emisor": "30796661373",
+    "emisor": "NUBESOFT S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "USD",
+    "tipo_cambio": "1449.03",
+    "neto": "1208.00",
+    "no_gravado": "0",
+    "iva": "253.68",
+    "iva_por_alicuota": {
+      "21": "253.68"
+    },
+    "percepciones": "0.00",
+    "total": "1461.68",
+    "cae": "30776092909070",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "nubesoft_invoice_nov_2026.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0005-00009799",
+    "fecha": "2026-11-08",
+    "cuit_emisor": "30796661373",
+    "emisor": "NUBESOFT S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "USD",
+    "tipo_cambio": null,
+    "neto": "1476.00",
+    "no_gravado": "0",
+    "iva": "309.96",
+    "iva_por_alicuota": {
+      "21": "309.96"
+    },
+    "percepciones": "0.00",
+    "total": "1785.96",
+    "cae": "60279616225642",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "papelera_del_sur_2026-11.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0004-00010564",
+    "fecha": "2026-11-05",
+    "cuit_emisor": "30539970005",
+    "emisor": "PAPELERA DEL SUR S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "3400639.92",
+    "no_gravado": "0",
+    "iva": "714134.38",
+    "iva_por_alicuota": {
+      "21": "714134.38"
+    },
+    "percepciones": "0.00",
+    "total": "4114774.30",
+    "cae": "18110428628633",
+    "asociado": "",
+    "renglones": 7,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "papelera_del_sur_FA_0004-00016291.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0004-00016291",
+    "fecha": "2026-11-02",
+    "cuit_emisor": "30539970005",
+    "emisor": "PAPELERA DEL SUR S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "614226.08",
+    "no_gravado": "0",
+    "iva": "128987.48",
+    "iva_por_alicuota": {
+      "21": "128987.48"
+    },
+    "percepciones": "0.00",
+    "total": "743213.56",
+    "cae": "79968565640051",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "papelera_del_sur_FA_dic.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0001-00001328",
+    "fecha": "2026-11-05",
+    "cuit_emisor": "30648006923",
+    "emisor": "TRANSPORTES DEL LITORAL S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "255351.98",
+    "no_gravado": "0",
+    "iva": "53623.92",
+    "iva_por_alicuota": {
+      "21": "53623.92"
+    },
+    "percepciones": "0.00",
+    "total": "308975.90",
+    "cae": "91206523116840",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "papelera_factura.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "DUPLICADO",
+    "tipo": "FA",
+    "numero": "0004-00016291",
+    "fecha": "2026-11-02",
+    "cuit_emisor": "30539970005",
+    "emisor": "PAPELERA DEL SUR S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "614226.08",
+    "no_gravado": "0",
+    "iva": "128987.48",
+    "iva_por_alicuota": {
+      "21": "128987.48"
+    },
+    "percepciones": "0.00",
+    "total": "743213.56",
+    "cae": "79968565640051",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [
+      "Ya está en papelera_del_sur_FA_0004-00016291.pdf"
+    ],
+    "revisar": false
+  },
+  {
+    "archivo": "plasticos_avellaneda_24155.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0002-00024155",
+    "fecha": "2026-11-25",
+    "cuit_emisor": "30680544564",
+    "emisor": "PLÁSTICOS AVELLANEDA S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "440683.02",
+    "no_gravado": "0",
+    "iva": "92543.43",
+    "iva_por_alicuota": {
+      "21": "92543.43"
+    },
+    "percepciones": "0.00",
+    "total": "533226.45",
+    "cae": "98789180977165",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "quimica_del_plata_6312.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0001-00006312",
+    "fecha": "2026-11-02",
+    "cuit_emisor": "30596381821",
+    "emisor": "QUÍMICA DEL PLATA S.R.L.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "1985330.04",
+    "no_gravado": "0",
+    "iva": "416919.31",
+    "iva_por_alicuota": {
+      "21": "416919.31"
+    },
+    "percepciones": "0.00",
+    "total": "2402249.35",
+    "cae": "27268426987088",
+    "asociado": "",
+    "renglones": 5,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "quimica_fact_7535.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FB",
+    "numero": "0004-00007535",
+    "fecha": "2026-11-05",
+    "cuit_emisor": "30596381821",
+    "emisor": "QUÍMICA DEL PLATA S.R.L.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "0",
+    "no_gravado": "951263.02",
+    "iva": "0",
+    "iva_por_alicuota": {},
+    "percepciones": "0.00",
+    "total": "951263.02",
+    "cae": "43935269623906",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [
+      "Comprobante B: no genera crédito fiscal de IVA"
+    ],
+    "revisar": false
+  },
+  {
+    "archivo": "scan_1608.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "ocr",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0004-00016821",
+    "fecha": "2026-11-03",
+    "cuit_emisor": "30680544564",
+    "emisor": "PLÁSTICOS AVELLANEDA S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "731978.09",
+    "no_gravado": "0",
+    "iva": "153715.40",
+    "iva_por_alicuota": {
+      "21": "153715.40"
+    },
+    "percepciones": "0.00",
+    "total": "885693.49",
+    "cae": "12300083466752",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "scan_2241.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "ocr",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0005-00001967",
+    "fecha": "2026-11-06",
+    "cuit_emisor": "30570539696",
+    "emisor": "TEXTIL SUDAMERICANA S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "1949641.99",
+    "no_gravado": "0",
+    "iva": "409424.82",
+    "iva_por_alicuota": {
+      "21": "409424.82"
+    },
+    "percepciones": "0.00",
+    "total": "2359066.81",
+    "cae": "54286179264434",
+    "asociado": "",
+    "renglones": 4,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "scan_5987.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "ocr",
+    "formato": "fiscal",
+    "estado": "DUPLICADO",
+    "tipo": "FA",
+    "numero": "0005-00004644",
+    "fecha": "2026-11-04",
+    "cuit_emisor": "30584393795",
+    "emisor": "CLIMATIZACIÓN INTEGRAL S.R.L.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "524645.99",
+    "no_gravado": "0",
+    "iva": "110175.66",
+    "iva_por_alicuota": {
+      "21": "110175.66"
+    },
+    "percepciones": "0.00",
+    "total": "634821.65",
+    "cae": "86492612190172",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [
+      "Ya está en Factura A 0005-00004644.pdf"
+    ],
+    "revisar": false
+  },
+  {
+    "archivo": "scan_6691.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "ocr",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0005-00017047",
+    "fecha": "2026-11-20",
+    "cuit_emisor": "30619667206",
+    "emisor": "GRÁFICA MODERNA S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "1088397.88",
+    "no_gravado": "0",
+    "iva": "228563.56",
+    "iva_por_alicuota": {
+      "21": "228563.56"
+    },
+    "percepciones": "0.00",
+    "total": "1316961.44",
+    "cae": "86853768471945",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "scan_6956.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "ocr",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0002-00015979",
+    "fecha": "2026-11-11",
+    "cuit_emisor": "30603682760",
+    "emisor": "LABORATORIO DE CALIDAD AUSTRAL S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "1200126.96",
+    "no_gravado": "0",
+    "iva": "252026.66",
+    "iva_por_alicuota": {
+      "21": "252026.66"
+    },
+    "percepciones": "0.00",
+    "total": "1452153.62",
+    "cae": "48970449933734",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "scan_8755.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "ocr",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0005-00023693",
+    "fecha": "2026-11-06",
+    "cuit_emisor": "30701672429",
+    "emisor": "IMPRENTA GRÁFICA NORTE S.R.L.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "617932.09",
+    "no_gravado": "0",
+    "iva": "129765.74",
+    "iva_por_alicuota": {
+      "21": "129765.74"
+    },
+    "percepciones": "0.00",
+    "total": "747697.83",
+    "cae": "50911731256261",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [
+      "Total ilegible en el original: se calculó como neto + IVA + percepciones"
+    ],
+    "revisar": true
+  },
+  {
+    "archivo": "seguridad integral nov.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0005-00023516",
+    "fecha": "2026-11-10",
+    "cuit_emisor": "30752002499",
+    "emisor": "SEGURIDAD INTEGRAL S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "1137831.00",
+    "no_gravado": "0",
+    "iva": "238944.51",
+    "iva_por_alicuota": {
+      "21": "238944.51"
+    },
+    "percepciones": "0.00",
+    "total": "1376775.51",
+    "cae": "40475105284216",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "servicios_fact_8951.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0001-00008951",
+    "fecha": "2026-11-13",
+    "cuit_emisor": "30784472555",
+    "emisor": "SERVICIOS INFORMÁTICOS PATAGONIA S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "878447.03",
+    "no_gravado": "0",
+    "iva": "184473.88",
+    "iva_por_alicuota": {
+      "21": "184473.88"
+    },
+    "percepciones": "0.00",
+    "total": "1063020.91",
+    "cae": "76351508734691",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [
+      "El comprobante no cierra: componentes 1062920.91, total 1063020.91"
+    ],
+    "revisar": true
+  },
+  {
+    "archivo": "servicios_informaticos_patagonia_13643.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0004-00013643",
+    "fecha": "2026-11-05",
+    "cuit_emisor": "30784472555",
+    "emisor": "SERVICIOS INFORMÁTICOS PATAGONIA S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "421948.00",
+    "no_gravado": "0",
+    "iva": "88609.08",
+    "iva_por_alicuota": {
+      "21": "88609.08"
+    },
+    "percepciones": "0.00",
+    "total": "510557.08",
+    "cae": "22578051737006",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "servicios_informaticos_patagonia_3761.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "ticket",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0003-00003761",
+    "fecha": "2026-11-04",
+    "cuit_emisor": "30784472555",
+    "emisor": "SERVICIOS INFORMÁTICOS PATAGONIA S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "1726584.96",
+    "no_gravado": "0",
+    "iva": "362582.84",
+    "iva_por_alicuota": {
+      "21": "362582.84"
+    },
+    "percepciones": "0",
+    "total": "2089167.80",
+    "cae": "68693166032941",
+    "asociado": "",
+    "renglones": 4,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "transportes_andinos_2026-11.pdf",
+    "paginas": [
+      1,
+      2,
+      3
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0002-00017671",
+    "fecha": "2026-11-03",
+    "cuit_emisor": "30773388997",
+    "emisor": "TRANSPORTES ANDINOS S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "15819302.29",
+    "no_gravado": "0",
+    "iva": "3322053.49",
+    "iva_por_alicuota": {
+      "21": "3322053.49"
+    },
+    "percepciones": "0.00",
+    "total": "19141355.78",
+    "cae": "22034948997639",
+    "asociado": "",
+    "renglones": 60,
+    "avisos": [],
+    "revisar": false
+  },
+  {
+    "archivo": "transportes_andinos_nov.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0005-00011285",
+    "fecha": "2026-11-11",
+    "cuit_emisor": "30773388997",
+    "emisor": "TRANSPORTES ANDINOS S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "775182.95",
+    "no_gravado": "0",
+    "iva": "162788.42",
+    "iva_por_alicuota": {
+      "21": "162788.42"
+    },
+    "percepciones": "0.00",
+    "total": "937971.37",
+    "cae": "91676256034141",
+    "asociado": "",
+    "renglones": 3,
+    "avisos": [
+      "El archivo contiene 2 comprobantes"
+    ],
+    "revisar": false
+  },
+  {
+    "archivo": "transportes_andinos_nov.pdf",
+    "paginas": [
+      2
+    ],
+    "metodo": "texto",
+    "formato": "fiscal",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0002-00020220",
+    "fecha": "2026-11-16",
+    "cuit_emisor": "30773388997",
+    "emisor": "TRANSPORTES ANDINOS S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "267242.91",
+    "no_gravado": "0",
+    "iva": "56121.01",
+    "iva_por_alicuota": {
+      "21": "56121.01"
+    },
+    "percepciones": "0.00",
+    "total": "323363.92",
+    "cae": "88061356939794",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [
+      "El archivo contiene 2 comprobantes"
+    ],
+    "revisar": false
+  },
+  {
+    "archivo": "transportes_fact_6079.pdf",
+    "paginas": [
+      1
+    ],
+    "metodo": "texto",
+    "formato": "comercial",
+    "estado": "VALIDO",
+    "tipo": "FA",
+    "numero": "0004-00006079",
+    "fecha": "2026-11-13",
+    "cuit_emisor": "30773388997",
+    "emisor": "Transportes Andinos S.A.",
+    "cuit_receptor": "30633806129",
+    "moneda": "ARS",
+    "tipo_cambio": null,
+    "neto": "849901.89",
+    "no_gravado": "0",
+    "iva": "178479.40",
+    "iva_por_alicuota": {
+      "21": "178479.40"
+    },
+    "percepciones": "0",
+    "total": "1028381.29",
+    "cae": "55672253292930",
+    "asociado": "",
+    "renglones": 2,
+    "avisos": [],
+    "revisar": false
+  }
+]

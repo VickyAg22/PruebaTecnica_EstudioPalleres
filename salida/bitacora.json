@@ -1,0 +1,13 @@
+[
+  {
+    "skill": "leer_comprobantes",
+    "segundos": 42.7,
+    "resumen": "66 archivos, 67 comprobantes: 60 VALIDO, 2 FUERA_DE_PERIODO, 2 DUPLICADO, 1 AJENO, 1 NO_FISCAL, 1 ILEGIBLE",
+    "avisos": [
+      "Factura A 0004-00022981.pdf: el PDF está dañado y no se puede abrir: pedir una copia al proveedor",
+      "scan_8755.pdf: Total ilegible en el original: se calculó como neto + IVA + percepciones",
+      "servicios_fact_8951.pdf: El comprobante no cierra: componentes 1062920.91, total 1063020.91"
+    ],
+    "errores": []
+  }
+]
