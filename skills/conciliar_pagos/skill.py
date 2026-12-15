@@ -9,7 +9,7 @@ from nucleo import config
 from nucleo.modelos import Cancelacion, Deuda, Estado, Hallazgo, Pago
 from nucleo.orquestador import Resultado
 from nucleo.utiles import sin_acentos
-from skills.conciliar_libro.skill import cotizacion, pesos
+from skills.conciliar_libro.skill import cotizacion, numero, pesos
 
 CERO = Decimal("0")
 CENTAVO = Decimal("0.01")
@@ -55,7 +55,7 @@ def armar_deudas(ctx):
             if x.estado == "NO_REGISTRADO":
                 d.nota = "No está en el libro de compras"
             if c.moneda == "EUR":         # se registró y se paga en pesos
-                d.moneda, d.total, d.nota = "ARS", x.en_pesos["total"], f"EUR {c.total}"
+                d.moneda, d.total, d.nota = "ARS", x.en_pesos["total"], f"EUR {numero(c.total)}"
             elif c.moneda != "ARS":
                 d.tc = x.en_pesos["total"] / c.total
         if d.tipo.startswith("NC"):
@@ -279,9 +279,9 @@ def ejecutar(contexto) -> Resultado:
     ambiguos = asignar(pagos, deudas)
     hallazgos = []
 
-    def anotar(severidad, categoria, proveedor, comprobante, detalle, accion):
+    def anotar(severidad, categoria, proveedor, comprobante, detalle, accion, importe=None):
         hallazgos.append(Hallazgo(severidad, categoria, proveedor or "Desconocido", comprobante,
-                                  detalle, accion))
+                                  detalle, accion, importe=importe))
 
     def ids(ds):
         return ", ".join(f"{d.tipo} {d.numero}" for d in ds)
@@ -293,26 +293,26 @@ def ejecutar(contexto) -> Resultado:
         if p.estado == "POSIBLE_DUPLICADO":
             anotar("ALTA", "Posible pago duplicado", p.proveedor, ids(p.deudas),
                    f"{que}. {p.criterio}",
-                   "Confirmar con el proveedor y pedir la devolución o tomarlo a cuenta")
+                   "Confirmar con el proveedor y pedir la devolución o tomarlo a cuenta", p.importe)
         elif p.estado == "SIN_IDENTIFICAR":
             anotar("ALTA", "Pago sin identificar", "", "",
                    que + (". El CUIT no es de ningún proveedor registrado" if p.cuit else ""),
-                   "Averiguar a quién se pagó y por qué concepto")
+                   "Averiguar a quién se pagó y por qué concepto", p.importe)
         elif p.estado == "SIN_ASIGNAR" and m.fila not in filas_ambiguas:
             anotar("ALTA", "Pago sin asignar", p.proveedor, "", que,
-                   "Averiguar qué factura cancela")
+                   "Averiguar qué factura cancela", p.importe)
         elif p.criterio.startswith("Cheque"):
             anotar("MEDIA", "Cheque asignado por importe", p.proveedor, ids(p.deudas), que,
-                   "Verificar el beneficiario en la chequera: el banco no lo informa")
+                   "Verificar el beneficiario en la chequera: el banco no lo informa", p.importe)
         for d in p.deudas if p.estado == "ASIGNADO" else []:
             if d.fecha > m.fecha:
                 anotar("MEDIA", "Pago anterior a la factura", p.proveedor, ids([d]),
                        f"{que}. La factura es del {d.fecha:%d/%m/%Y}",
-                       "Confirmar que fue un anticipo")
+                       "Confirmar que fue un anticipo", p.importe)
     for p, opciones in ambiguos:
         anotar("ALTA", "Varias facturas posibles", p.proveedor, "",
                f"Pago de {pesos(p.importe)} (banco, fila {p.movimiento.fila}): "
-               + " o ".join(ids(o) for o in opciones), "Elegir qué facturas cancela")
+               + " o ".join(ids(o) for o in opciones), "Elegir qué facturas cancela", p.importe)
     for p, m in devoluciones:
         despues = p.movimiento.fecha <= config.FECHA_CORTE < m.fecha
         factura = [d for d in deudas if d.cuit == p.cuit and d.total == p.importe]
@@ -320,39 +320,42 @@ def ejecutar(contexto) -> Resultado:
                ids(factura) if len(factura) == 1 else "",
                f"{pesos(p.importe)} salió el {p.movimiento.fecha:%d/%m/%Y} y volvió el "
                f"{m.fecha:%d/%m/%Y}", "La deuda seguía pendiente al corte, aunque el banco muestre "
-               "el débito" if despues else "No se toma como pago")
+               "el débito" if despues else "No se toma como pago", p.importe)
     for r, d in ret_deducidas:
         anotar("BAJA", "Retención sin comprobante indicado", d.proveedor, ids([d]),
                f"Certificado {r.certificado}: se asignó porque su base es igual al neto",
-               "Completar el comprobante en el certificado")
+               "Completar el comprobante en el certificado", r.importe)
     for r in ret_sueltas:
         anotar("ALTA", "Retención sin asignar", proveedores.get(r.cuit, {}).get("nombre"), "",
-               f"Certificado {r.certificado} por {pesos(r.importe)}", "Averiguar a qué factura corresponde")
+               f"Certificado {r.certificado} por {pesos(r.importe)}", "Averiguar a qué factura corresponde",
+               r.importe)
     for nc in nc_sueltas:
         anotar("MEDIA", "Nota de crédito sin factura", nc.proveedor, ids([nc]),
-               f"{pesos(-nc.total)} sin aplicar", "Indicar a qué factura corresponde")
+               f"{pesos(-nc.total)} sin aplicar", "Indicar a qué factura corresponde", -nc.total)
     for x in contexto["cruces_libro"]:
         if x.estado == "SIN_COMPROBANTE":
             d = next(d for d in deudas if (d.cuit, d.numero) == (x.cuit, x.registro.numero))
             if any(c.medio == "PAGO" for c in d.cancelaciones):
                 anotar("ALTA", "Pagada sin comprobante", d.proveedor, ids([d]),
                        f"Se pagaron {pesos(d.total)} sin tener la factura",
-                       "Pedir el comprobante al proveedor")
+                       f"Pedir el comprobante al proveedor. Si no aparece, quitar del libro el IVA "
+                       f"de {pesos(x.registro.iva)}", d.total)
     for d in deudas:
         if d.tipo[0] == "F" and d.saldo() < -CENTAVO:
             anotar("ALTA", "Saldo a favor", d.proveedor, ids([d]),
                    f"Se pagó completa y después llegó una nota de crédito: quedan "
                    f"{pesos(d.en_pesos(-d.saldo()))} a favor",
-                   "Pedir la devolución o descontarlo del próximo pago")
+                   "Pedir la devolución o descontarlo del próximo pago",
+                   d.en_pesos(-d.saldo()))
         if d.moneda == "USD":
             for c in [c for c in d.cancelaciones if c.medio == "PAGO"]:
                 _, tc = cotizacion(c.fecha, contexto["cotizaciones"])
                 dif = (c.importe * (tc - d.tc)).quantize(CENTAVO)
                 anotar("BAJA", "Diferencia de cambio", d.proveedor, ids([d]),
-                       f"USD {c.importe}: registrada a {d.tc:.2f} y pagada el "
-                       f"{c.fecha:%d/%m/%Y} a {tc} (BNA vendedor). "
+                       f"USD {numero(c.importe)}: registrada a {numero(d.tc)} y pagada el "
+                       f"{c.fecha:%d/%m/%Y} a {numero(tc)} (BNA vendedor). "
                        f"{'Pérdida' if dif > 0 else 'Ganancia'} de {pesos(abs(dif))}",
-                       "Registrar la diferencia de cambio")
+                       "Registrar la diferencia de cambio", abs(dif))
 
     # Controles
     egresos = sum((m.importe for m in movimientos if m.importe < 0), CERO)

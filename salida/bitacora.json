@@ -1,8 +1,8 @@
 [
   {
     "skill": "leer_comprobantes",
-    "segundos": 43.1,
-    "resumen": "66 archivos, 67 comprobantes: 60 VALIDO, 2 FUERA_DE_PERIODO, 2 DUPLICADO, 1 AJENO, 1 NO_FISCAL, 1 ILEGIBLE",
+    "segundos": 75.9,
+    "resumen": "66 archivos, 67 comprobantes: 60 VALIDO, 2 FUERA_DE_PERIODO, 2 DUPLICADO, 1 ILEGIBLE, 1 AJENO, 1 NO_FISCAL",
     "avisos": [
       "Factura A 0004-00022981.pdf: el PDF está dañado y no se puede abrir: pedir una copia al proveedor",
       "scan_8755.pdf: Total ilegible en el original: se calculó como neto + IVA + percepciones",
@@ -12,7 +12,7 @@
   },
   {
     "skill": "leer_planillas",
-    "segundos": 0.2,
+    "segundos": 0.7,
     "resumen": "63 registros del libro, 32 pendientes de octubre, 2902 movimientos bancarios, 8 retenciones",
     "avisos": [
       "Libro fila 24: Fecha '11/05/2026' cargada como mes/día: se tomó 05/11/2026"
@@ -22,7 +22,7 @@
   {
     "skill": "conciliar_libro",
     "segundos": 0.0,
-    "resumen": "50 COINCIDE, 10 CON_DIFERENCIAS, 1 DUPLICADO_EN_LIBRO, 1 COMPROBANTE_ILEGIBLE, 1 SIN_COMPROBANTE, 1 NO_REGISTRADO; 14 hallazgos",
+    "resumen": "48 COINCIDE, 12 CON_DIFERENCIAS, 1 DUPLICADO_EN_LIBRO, 1 COMPROBANTE_ILEGIBLE, 1 SIN_COMPROBANTE, 1 NO_REGISTRADO; 16 hallazgos",
     "avisos": [
       "[ALTA] IVA mal computado - QUÍMICA DEL PLATA S.R.L. FB 0004-00007535: Factura B: no discrimina IVA, pero el libro computa $165.095,23 como crédito fiscal",
       "[ALTA] Importe distinto - SEGURIDAD INTEGRAL S.A. FA 0005-00023516: total: libro $1.736.775,51, comprobante $1.376.775,51",
@@ -36,13 +36,14 @@
       "[MEDIA] Comprobante mal sumado - SERVICIOS INFORMÁTICOS PATAGONIA S.A. FA 0001-00008951: El comprobante dice $1.063.020,91, pero sus importes suman $1.062.920,91",
       "[MEDIA] Fuera de período - MANTENIMIENTO EDILICIO SUR S.R.L. FA 0005-00001719: Emitido el 28/10/2026 y registrado en el mes de cierre",
       "[MEDIA] Número incorrecto - TRANSPORTES DEL LITORAL S.A. FA 0002-00019672: El libro tiene 0003-00019672; el comprobante, 0002-00019672",
-      "[MEDIA] Tipo de cambio sin verificar - INSTRUMENTAL EUROPEO S.A. FA 0003-00023154: Factura por EUR 22597.96. Se usó el tipo de cambio anotado en el libro, 1637.65, pero la hoja Cotizaciones no tiene EUR"
+      "[MEDIA] Tipo de cambio sin verificar - INSTRUMENTAL EUROPEO S.A. FA 0003-00023154: Factura por EUR 22.597,96. Se usó el tipo de cambio anotado en el libro, 1.637,65, pero la hoja Cotizaciones no tiene EUR",
+      "[MEDIA] Total ilegible - IMPRENTA GRÁFICA NORTE S.R.L. FA 0005-00023693: El total está tapado en el original. Se calculó $747.697,83 sumando neto, IVA y percepciones, y coincide con el libro"
     ],
     "errores": []
   },
   {
     "skill": "conciliar_pagos",
-    "segundos": 0.0,
+    "segundos": 0.1,
     "resumen": "81 ASIGNADO, 2 SIN_IDENTIFICAR, 1 RECHAZADO, 1 POSIBLE_DUPLICADO; pendiente al 30/11: $106.844.848,55, al final: $10.007.682,62",
     "avisos": [
       "[ALTA] Pagada sin comprobante - CONSULTORA DELTA S.A. FA 0001-00023431: Se pagaron $918.618,69 sin tener la factura",
@@ -55,6 +56,13 @@
       "[MEDIA] Cheque asignado por importe - INSUMOS AGRO PAMPA S.A. FA 0001-00015785: CHEQUE CLEARING N° 67980746, 04/12/2026, $1.917.992,75 (banco, fila 1805)",
       "[MEDIA] Pago anterior a la factura - ALQUILERES INDUSTRIALES OESTE S.A. FA 0004-00016824: DEB. TRANSF ALQUILERES IND. OE OP-5742, 11/11/2026, $3.681.949,09 (banco, fila 545). La factura es del 18/11/2026"
     ],
+    "errores": []
+  },
+  {
+    "skill": "generar_excel",
+    "segundos": 0.1,
+    "resumen": "salida/conciliacion_noviembre_2026.xlsx, 28 puntos para revisar",
+    "avisos": [],
     "errores": []
   }
 ]

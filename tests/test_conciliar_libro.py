@@ -21,7 +21,8 @@ def test_hallazgos_esperados(ctx):
         ("CUIT incorrecto", "02744"), ("CUIT incorrecto", "11530"),
         ("Comprobante ilegible", "22981"), ("Comprobante mal sumado", "08951"),
         ("Fuera de período", "01719"), ("Número incorrecto", "19672"),
-        ("Tipo de cambio sin verificar", "23154"), ("Redondeo", "05345")}
+        ("Tipo de cambio sin verificar", "23154"), ("Redondeo", "05345"),
+        ("Total ilegible", "23693"), ("Fecha mal cargada", "13643")}
 
 
 def test_cada_registro_tiene_un_resultado(ctx):

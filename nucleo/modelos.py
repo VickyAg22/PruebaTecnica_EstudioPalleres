@@ -122,6 +122,7 @@ class Hallazgo:
     accion: str
     fila_libro: int | None = None
     archivo: str = ""
+    importe: Decimal | None = None      # monto en juego, en pesos
 
 
 @dataclass

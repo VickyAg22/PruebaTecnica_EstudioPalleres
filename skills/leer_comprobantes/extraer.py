@@ -1,7 +1,9 @@
 """Obtiene las líneas de texto de cada página, con OCR cuando hace falta."""
 import logging
 import math
+import os
 import re
+import sys
 from functools import lru_cache
 from pathlib import Path
 from statistics import median
@@ -19,9 +21,31 @@ class ArchivoDanado(Exception):
     pass
 
 
+def _preparar_windows():
+    """El OCR necesita el runtime de Visual C++, que no viene con Windows.
+
+    msvc-runtime lo deja en la carpeta del entorno. Una vez cargado, las
+    librerías lo encuentran aunque no esté instalado en el sistema.
+    """
+    if os.name != "nt":
+        return
+    import ctypes
+    for nombre in ("msvcp140.dll", "msvcp140_1.dll"):
+        ruta = Path(sys.prefix) / nombre
+        if ruta.exists():
+            ctypes.WinDLL(str(ruta))
+
+
 @lru_cache(maxsize=1)
 def _motor():
-    from rapidocr import RapidOCR
+    _preparar_windows()
+    try:
+        from rapidocr import RapidOCR
+        import onnxruntime  # noqa: F401
+    except ImportError as e:
+        ayuda = (". Probá instalar Visual C++ Redistributable: "
+                 "winget install Microsoft.VCRedist.2015+.x64") if os.name == "nt" else ""
+        raise RuntimeError(f"no se pudo cargar el OCR ({e}){ayuda}") from e
     motor = RapidOCR()
     logging.getLogger("RapidOCR").setLevel(logging.ERROR)
     return motor

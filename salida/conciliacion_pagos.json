@@ -2120,7 +2120,7 @@
       "total": "37007549.19",
       "tc": "1",
       "neto": "18676.00",
-      "nota": "EUR 22597.96",
+      "nota": "EUR 22.597,96",
       "cancelaciones": [
         {
           "fecha": "2026-12-04",
@@ -3310,9 +3310,10 @@
       "proveedor": "CONSULTORA DELTA S.A.",
       "comprobante": "FA 0001-00023431",
       "detalle": "Se pagaron $918.618,69 sin tener la factura",
-      "accion": "Pedir el comprobante al proveedor",
+      "accion": "Pedir el comprobante al proveedor. Si no aparece, quitar del libro el IVA de $159.429,69",
       "fila_libro": null,
-      "archivo": ""
+      "archivo": "",
+      "importe": "918618.69"
     },
     {
       "severidad": "ALTA",
@@ -3322,7 +3323,8 @@
       "detalle": "TRF INMEDIATA CUIT 30628599205, 17/11/2026, $696.406,00 (banco, fila 890). El CUIT no es de ningún proveedor registrado",
       "accion": "Averiguar a quién se pagó y por qué concepto",
       "fila_libro": null,
-      "archivo": ""
+      "archivo": "",
+      "importe": "696406.00"
     },
     {
       "severidad": "ALTA",
@@ -3332,7 +3334,8 @@
       "detalle": "CHEQUE CLEARING N° 18022617, 04/12/2026, $258.676,00 (banco, fila 1777)",
       "accion": "Averiguar a quién se pagó y por qué concepto",
       "fila_libro": null,
-      "archivo": ""
+      "archivo": "",
+      "importe": "258676.00"
     },
     {
       "severidad": "ALTA",
@@ -3342,7 +3345,8 @@
       "detalle": "TRF INMEDIATA CUIT 30713982471, 21/12/2026, $1.482.310,55 (banco, fila 2461). Igual al pago del 15/12/2026",
       "accion": "Confirmar con el proveedor y pedir la devolución o tomarlo a cuenta",
       "fila_libro": null,
-      "archivo": ""
+      "archivo": "",
+      "importe": "1482310.55"
     },
     {
       "severidad": "ALTA",
@@ -3352,7 +3356,8 @@
       "detalle": "Se pagó completa y después llegó una nota de crédito: quedan $537.611,37 a favor",
       "accion": "Pedir la devolución o descontarlo del próximo pago",
       "fila_libro": null,
-      "archivo": ""
+      "archivo": "",
+      "importe": "537611.37"
     },
     {
       "severidad": "ALTA",
@@ -3362,7 +3367,8 @@
       "detalle": "$2.065.733,67 salió el 30/11/2026 y volvió el 01/12/2026",
       "accion": "La deuda seguía pendiente al corte, aunque el banco muestre el débito",
       "fila_libro": null,
-      "archivo": ""
+      "archivo": "",
+      "importe": "2065733.67"
     },
     {
       "severidad": "MEDIA",
@@ -3372,7 +3378,8 @@
       "detalle": "CHEQUE CLEARING N° 86123753, 16/11/2026, $1.878.460,85 (banco, fila 795)",
       "accion": "Verificar el beneficiario en la chequera: el banco no lo informa",
       "fila_libro": null,
-      "archivo": ""
+      "archivo": "",
+      "importe": "1878460.85"
     },
     {
       "severidad": "MEDIA",
@@ -3382,7 +3389,8 @@
       "detalle": "CHEQUE CLEARING N° 67980746, 04/12/2026, $1.917.992,75 (banco, fila 1805)",
       "accion": "Verificar el beneficiario en la chequera: el banco no lo informa",
       "fila_libro": null,
-      "archivo": ""
+      "archivo": "",
+      "importe": "1917992.75"
     },
     {
       "severidad": "MEDIA",
@@ -3392,27 +3400,30 @@
       "detalle": "DEB. TRANSF ALQUILERES IND. OE OP-5742, 11/11/2026, $3.681.949,09 (banco, fila 545). La factura es del 18/11/2026",
       "accion": "Confirmar que fue un anticipo",
       "fila_libro": null,
-      "archivo": ""
+      "archivo": "",
+      "importe": "3681949.09"
     },
     {
       "severidad": "BAJA",
       "categoria": "Diferencia de cambio",
       "proveedor": "NUBESOFT S.A.",
       "comprobante": "FA 0005-00009799",
-      "detalle": "USD 1785.96: registrada a 1406.25 y pagada el 16/11/2026 a 1429.33 (BNA vendedor). Pérdida de $41.219,96",
+      "detalle": "USD 1.785,96: registrada a 1.406,25 y pagada el 16/11/2026 a 1.429,33 (BNA vendedor). Pérdida de $41.219,96",
       "accion": "Registrar la diferencia de cambio",
       "fila_libro": null,
-      "archivo": ""
+      "archivo": "",
+      "importe": "41219.96"
     },
     {
       "severidad": "BAJA",
       "categoria": "Diferencia de cambio",
       "proveedor": "NUBESOFT S.A.",
       "comprobante": "FA 0005-00018283",
-      "detalle": "USD 1461.68: registrada a 1449.03 y pagada el 16/11/2026 a 1429.33 (BNA vendedor). Ganancia de $28.795,10",
+      "detalle": "USD 1.461,68: registrada a 1.449,03 y pagada el 16/11/2026 a 1.429,33 (BNA vendedor). Ganancia de $28.795,10",
       "accion": "Registrar la diferencia de cambio",
       "fila_libro": null,
-      "archivo": ""
+      "archivo": "",
+      "importe": "28795.10"
     },
     {
       "severidad": "BAJA",
@@ -3422,7 +3433,8 @@
       "detalle": "Certificado 05287-00095148: se asignó porque su base es igual al neto",
       "accion": "Completar el comprobante en el certificado",
       "fila_libro": null,
-      "archivo": ""
+      "archivo": "",
+      "importe": "20040.38"
     },
     {
       "severidad": "BAJA",
@@ -3432,7 +3444,8 @@
       "detalle": "Certificado 07029-00042667: se asignó porque su base es igual al neto",
       "accion": "Completar el comprobante en el certificado",
       "fila_libro": null,
-      "archivo": ""
+      "archivo": "",
+      "importe": "15030.28"
     }
   ]
 }

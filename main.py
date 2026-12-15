@@ -33,8 +33,11 @@ def main():
     from nucleo.orquestador import Orquestador
 
     config.SALIDA.mkdir(exist_ok=True)
-    Orquestador(RAIZ / "skills", config.SALIDA).correr(
-        {"carpeta_datos": config.DATOS, "carpeta_facturas": config.DATOS / "facturas"})
+    try:
+        Orquestador(RAIZ / "skills", config.SALIDA).correr(
+            {"carpeta_datos": config.DATOS, "carpeta_facturas": config.DATOS / "facturas"})
+    except RuntimeError as e:
+        sys.exit(f"\nNo se pudo terminar: {e}")
 
 
 if __name__ == "__main__":

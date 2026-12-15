@@ -25,8 +25,12 @@ class Cruce:
     en_pesos: dict | None = None
 
 
+def numero(v: Decimal) -> str:
+    return f"{v:,.2f}".translate(str.maketrans(",.", ".,"))
+
+
 def pesos(v: Decimal) -> str:
-    return f"${v:,.2f}".translate(str.maketrans(",.", ".,"))
+    return "$" + numero(v)
 
 
 def cotizacion(fecha, cotizaciones):
@@ -40,16 +44,16 @@ def a_pesos(c: Comprobante, r: RegistroLibro | None, cotizaciones):
     signo = -1 if c.tipo.startswith("NC") else 1
     tc, nota, verificable = Decimal(1), "", True
     if c.tipo_cambio:
-        tc, nota = c.tipo_cambio, f"tipo de cambio de la factura, {c.tipo_cambio}"
+        tc, nota = c.tipo_cambio, f"tipo de cambio de la factura, {numero(c.tipo_cambio)}"
     elif c.moneda == "USD":
         dia, tc = cotizacion(c.fecha, cotizaciones)
-        nota = f"BNA vendedor del {dia:%d/%m/%Y}, {tc}"
+        nota = f"BNA vendedor del {dia:%d/%m/%Y}, {numero(tc)}"
     elif c.moneda != "ARS":
         m = re.search(r"TC\s*([\d.]+,\d+)", r.observaciones if r else "")
         if not m:
             return None, f"sin cotización de {c.moneda}", False
         tc = Decimal(m[1].replace(".", "").replace(",", "."))
-        nota, verificable = f"tipo de cambio anotado en el libro, {tc}", False
+        nota, verificable = f"tipo de cambio anotado en el libro, {numero(tc)}", False
     v = {k: (getattr(c, k) * tc * signo).quantize(Decimal("0.01"))
          for k in CAMPOS if k != "total"}
     v["total"] = (c.total * signo if tc == 1 else sum(v.values(), CERO))
@@ -115,12 +119,12 @@ def ejecutar(contexto) -> Resultado:
     def nombre(cuit, alternativa):
         return proveedores.get(cuit, {}).get("nombre", alternativa)
 
-    def anotar(severidad, categoria, r, c, detalle, accion):
+    def anotar(severidad, categoria, r, c, detalle, accion, importe=None):
         cuit = c.cuit_emisor if c else r.cuit
         hallazgos.append(Hallazgo(
             severidad, categoria, nombre(cuit, r.proveedor if r else c.emisor),
             f"{(c or r).tipo} {(c or r).numero}", detalle, accion,
-            r.fila if r else None, c.archivo if c else ""))
+            r.fila if r else None, c.archivo if c else "", importe))
 
     def ajustar(r, c, motivo, importes, a_confirmar=False):
         cuit = c.cuit_emisor if c else r.cuit
@@ -144,51 +148,62 @@ def ejecutar(contexto) -> Resultado:
         if c.estado == Estado.FUERA_DE_PERIODO:
             anotar("MEDIA", "Fuera de período", r, c,
                    f"Emitido el {c.fecha:%d/%m/%Y} y registrado en el mes de cierre",
-                   "Confirmar si corresponde registrarlo en este mes (por ejemplo, si llegó tarde)")
+                   "Confirmar si corresponde registrarlo en este mes (por ejemplo, si llegó tarde)",
+                   valores["total"])
         if r.fecha != c.fecha:
             anotar("BAJA", "Fecha distinta", r, c,
                    f"El libro tiene {r.fecha:%d/%m/%Y}; el comprobante, {c.fecha:%d/%m/%Y}",
                    "Corregir la fecha en el libro")
         if not verificable:
             anotar("MEDIA", "Tipo de cambio sin verificar", r, c,
-                   f"Factura por {c.moneda} {c.total}. Se usó el {nota}, pero la hoja "
+                   f"Factura por {c.moneda} {numero(c.total)}. Se usó el {nota}, pero la hoja "
                    f"Cotizaciones no tiene {c.moneda}",
-                   "Verificar la cotización con una fuente oficial")
+                   "Verificar la cotización con una fuente oficial", valores["total"])
         suma_c = c.neto + c.no_gravado + c.iva + c.percepciones
         if abs(suma_c - c.total) > TOLERANCIA:
             anotar("MEDIA", "Comprobante mal sumado", r, c,
                    f"El comprobante dice {pesos(c.total)}, pero sus importes suman {pesos(suma_c)}",
-                   "Pedir al proveedor que lo corrija")
+                   "Pedir al proveedor que lo corrija", abs(suma_c - c.total))
             ajustar(r, c, "Total mal sumado por el proveedor", {"total": suma_c - c.total}, True)
+
+        for aviso in r.avisos:
+            anotar("BAJA", "Fecha mal cargada", r, c, aviso, "Corregir la fecha en el libro")
+        if any(a.startswith("Total ilegible") for a in c.avisos):
+            anotar("MEDIA", "Total ilegible", r, c,
+                   f"El total está tapado en el original. Se calculó {pesos(c.total)} sumando "
+                   "neto, IVA y percepciones, y coincide con el libro" if c.total == r.total else
+                   f"El total está tapado en el original. Se calculó {pesos(c.total)}",
+                   "Verificarlo con una copia legible", valores["total"])
 
         grandes = {k: d for k, d in dif.items() if abs(d) > TOLERANCIA}
         if grandes:
             if c.tipo in ("FB", "FC"):
-                severidad, categoria = "ALTA", "IVA mal computado"
+                severidad, categoria, en_juego = "ALTA", "IVA mal computado", r.iva
                 detalle = (f"Factura {c.tipo[-1]}: no discrimina IVA, pero el libro computa "
                            f"{pesos(r.iva)} como crédito fiscal")
                 accion = "Pasar el importe completo a no gravado y quitar el crédito fiscal"
             elif set(grandes) == {"percepciones", "total"}:
                 severidad, categoria = "ALTA", "Percepción omitida"
+                en_juego = dif["percepciones"]
                 detalle = (f"El comprobante tiene percepciones por {pesos(valores['percepciones'])}; "
                            f"el libro, {pesos(r.percepciones)}")
                 accion = "Registrar la percepción"
             else:
-                severidad, categoria = "ALTA", "Importe distinto"
+                severidad, categoria, en_juego = "ALTA", "Importe distinto", dif["total"]
                 detalle = "; ".join(f"{CAMPOS[k]}: libro {pesos(getattr(r, k))}, comprobante "
                                     f"{pesos(valores[k])}" for k in grandes)
                 accion = "Corregir el importe en el libro"
-            anotar(severidad, categoria, r, c, detalle, accion)
+            anotar(severidad, categoria, r, c, detalle, accion, abs(en_juego))
             ajustar(r, c, categoria, grandes)
         elif any(dif.values()):
             anotar("BAJA", "Redondeo", r, c,
-                   f"Diferencia de {pesos(abs(dif['total']))} en el total", "Ninguna")
+                   f"Diferencia de {pesos(abs(dif['total']))} en el total", "Ninguna", abs(dif["total"]))
         cruces.append(Cruce(r, c, "CON_DIFERENCIAS" if len(hallazgos) > antes else "COINCIDE",
                             c.cuit_emisor, valores))
 
     for r, original in repetidos:
         anotar("ALTA", "Registrado dos veces", r, None,
-               f"Repite la fila {original.fila}", "Eliminar un registro")
+               f"Repite la fila {original.fila}", "Eliminar un registro", r.total)
         ajustar(r, None, "Registro repetido", {k: -getattr(r, k) for k in CAMPOS})
         cruces.append(Cruce(r, None, "DUPLICADO_EN_LIBRO", r.cuit))
 
@@ -196,7 +211,7 @@ def ejecutar(contexto) -> Resultado:
         anotar("ALTA", "Varios comprobantes posibles", r, None,
                "Podría corresponder a: " + ", ".join(
                    f"{c.tipo} {c.numero} ({c.archivo})" for c in candidatos),
-               "Elegir el comprobante correcto y corregir el libro")
+               "Elegir el comprobante correcto y corregir el libro", r.total)
         cruces.append(Cruce(r, None, "VARIOS_POSIBLES", r.cuit))
 
     # El nombre de un archivo dañado es solo una pista: no prueba su contenido.
@@ -206,12 +221,13 @@ def ejecutar(contexto) -> Resultado:
         if pista:
             anotar("MEDIA", "Comprobante ilegible", r, None,
                    f"Por el nombre parece ser '{pista.archivo}', pero el archivo está dañado",
-                   "Pedir una copia al proveedor y verificar los importes")
+                   "Pedir una copia al proveedor y verificar los importes", r.total)
             hallazgos[-1].archivo = pista.archivo
         else:
             anotar("ALTA", "Sin comprobante", r, None,
                    f"Registrado por {pesos(r.total)} sin comprobante que lo respalde",
-                   "Pedir el comprobante; sin él no corresponde computar el crédito fiscal")
+                   "Pedir el comprobante; sin él no corresponde computar el crédito fiscal",
+                   r.total)
         cruces.append(Cruce(r, None, "COMPROBANTE_ILEGIBLE" if pista else "SIN_COMPROBANTE", r.cuit))
 
     for c in sobrantes:
@@ -220,7 +236,7 @@ def ejecutar(contexto) -> Resultado:
         valores, _, _ = a_pesos(c, None, cotizaciones)
         anotar("ALTA", "No registrado", None, c,
                f"Comprobante del {c.fecha:%d/%m/%Y} por {pesos(c.total)} que no está en el libro",
-               "Registrarlo en el mes de cierre")
+               "Registrarlo en el mes de cierre", valores["total"])
         ajustar(None, c, "Comprobante no registrado", valores)
         cruces.append(Cruce(None, c, "NO_REGISTRADO", c.cuit_emisor, valores))
 

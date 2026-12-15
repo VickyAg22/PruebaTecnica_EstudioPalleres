@@ -8,7 +8,8 @@
       "detalle": "Factura B: no discrimina IVA, pero el libro computa $165.095,23 como crédito fiscal",
       "accion": "Pasar el importe completo a no gravado y quitar el crédito fiscal",
       "fila_libro": 22,
-      "archivo": "quimica_fact_7535.pdf"
+      "archivo": "quimica_fact_7535.pdf",
+      "importe": "165095.23"
     },
     {
       "severidad": "ALTA",
@@ -18,7 +19,8 @@
       "detalle": "total: libro $1.736.775,51, comprobante $1.376.775,51",
       "accion": "Corregir el importe en el libro",
       "fila_libro": 37,
-      "archivo": "seguridad integral nov.pdf"
+      "archivo": "seguridad integral nov.pdf",
+      "importe": "360000.00"
     },
     {
       "severidad": "ALTA",
@@ -28,7 +30,8 @@
       "detalle": "Comprobante del 30/11/2026 por $151.181,03 que no está en el libro",
       "accion": "Registrarlo en el mes de cierre",
       "fila_libro": null,
-      "archivo": "limpieza_total_11-2026.pdf"
+      "archivo": "limpieza_total_11-2026.pdf",
+      "importe": "151181.03"
     },
     {
       "severidad": "ALTA",
@@ -38,7 +41,8 @@
       "detalle": "El comprobante tiene percepciones por $21.762,40; el libro, $0,00",
       "accion": "Registrar la percepción",
       "fila_libro": 58,
-      "archivo": "envases_fact_12605.pdf"
+      "archivo": "envases_fact_12605.pdf",
+      "importe": "21762.40"
     },
     {
       "severidad": "ALTA",
@@ -48,7 +52,8 @@
       "detalle": "Repite la fila 43",
       "accion": "Eliminar un registro",
       "fila_libro": 44,
-      "archivo": ""
+      "archivo": "",
+      "importe": "560046.06"
     },
     {
       "severidad": "ALTA",
@@ -58,7 +63,8 @@
       "detalle": "Registrado por $918.618,69 sin comprobante que lo respalde",
       "accion": "Pedir el comprobante; sin él no corresponde computar el crédito fiscal",
       "fila_libro": 34,
-      "archivo": ""
+      "archivo": "",
+      "importe": "918618.69"
     },
     {
       "severidad": "MEDIA",
@@ -68,7 +74,8 @@
       "detalle": "El libro tiene 30606682760; el comprobante, 30603682760",
       "accion": "Corregir el CUIT en el libro",
       "fila_libro": 62,
-      "archivo": "Factura A 0004-00002744.pdf"
+      "archivo": "Factura A 0004-00002744.pdf",
+      "importe": null
     },
     {
       "severidad": "MEDIA",
@@ -78,7 +85,8 @@
       "detalle": "El libro tiene el CUIT vacío; el comprobante, 30742636115",
       "accion": "Corregir el CUIT en el libro",
       "fila_libro": 35,
-      "archivo": "Factura A 0002-00011530.pdf"
+      "archivo": "Factura A 0002-00011530.pdf",
+      "importe": null
     },
     {
       "severidad": "MEDIA",
@@ -88,7 +96,8 @@
       "detalle": "Por el nombre parece ser 'Factura A 0004-00022981.pdf', pero el archivo está dañado",
       "accion": "Pedir una copia al proveedor y verificar los importes",
       "fila_libro": 32,
-      "archivo": "Factura A 0004-00022981.pdf"
+      "archivo": "Factura A 0004-00022981.pdf",
+      "importe": "475139.08"
     },
     {
       "severidad": "MEDIA",
@@ -98,7 +107,8 @@
       "detalle": "El comprobante dice $1.063.020,91, pero sus importes suman $1.062.920,91",
       "accion": "Pedir al proveedor que lo corrija",
       "fila_libro": 42,
-      "archivo": "servicios_fact_8951.pdf"
+      "archivo": "servicios_fact_8951.pdf",
+      "importe": "100.00"
     },
     {
       "severidad": "MEDIA",
@@ -108,7 +118,8 @@
       "detalle": "Emitido el 28/10/2026 y registrado en el mes de cierre",
       "accion": "Confirmar si corresponde registrarlo en este mes (por ejemplo, si llegó tarde)",
       "fila_libro": 6,
-      "archivo": "mantenimiento_edilicio_sur_1719.pdf"
+      "archivo": "mantenimiento_edilicio_sur_1719.pdf",
+      "importe": "605629.16"
     },
     {
       "severidad": "MEDIA",
@@ -118,17 +129,41 @@
       "detalle": "El libro tiene 0003-00019672; el comprobante, 0002-00019672",
       "accion": "Corregir el punto de venta en el libro",
       "fila_libro": 21,
-      "archivo": "TDL_0002_00019672.pdf"
+      "archivo": "TDL_0002_00019672.pdf",
+      "importe": null
     },
     {
       "severidad": "MEDIA",
       "categoria": "Tipo de cambio sin verificar",
       "proveedor": "INSTRUMENTAL EUROPEO S.A.",
       "comprobante": "FA 0003-00023154",
-      "detalle": "Factura por EUR 22597.96. Se usó el tipo de cambio anotado en el libro, 1637.65, pero la hoja Cotizaciones no tiene EUR",
+      "detalle": "Factura por EUR 22.597,96. Se usó el tipo de cambio anotado en el libro, 1.637,65, pero la hoja Cotizaciones no tiene EUR",
       "accion": "Verificar la cotización con una fuente oficial",
       "fila_libro": 67,
-      "archivo": "instrumental_fact_23154.pdf"
+      "archivo": "instrumental_fact_23154.pdf",
+      "importe": "37007549.19"
+    },
+    {
+      "severidad": "MEDIA",
+      "categoria": "Total ilegible",
+      "proveedor": "IMPRENTA GRÁFICA NORTE S.R.L.",
+      "comprobante": "FA 0005-00023693",
+      "detalle": "El total está tapado en el original. Se calculó $747.697,83 sumando neto, IVA y percepciones, y coincide con el libro",
+      "accion": "Verificarlo con una copia legible",
+      "fila_libro": 29,
+      "archivo": "scan_8755.pdf",
+      "importe": "747697.83"
+    },
+    {
+      "severidad": "BAJA",
+      "categoria": "Fecha mal cargada",
+      "proveedor": "SERVICIOS INFORMÁTICOS PATAGONIA S.A.",
+      "comprobante": "FA 0004-00013643",
+      "detalle": "Fecha '11/05/2026' cargada como mes/día: se tomó 05/11/2026",
+      "accion": "Corregir la fecha en el libro",
+      "fila_libro": 24,
+      "archivo": "servicios_informaticos_patagonia_13643.pdf",
+      "importe": null
     },
     {
       "severidad": "BAJA",
@@ -138,7 +173,8 @@
       "detalle": "Diferencia de $0,02 en el total",
       "accion": "Ninguna",
       "fila_libro": 41,
-      "archivo": "catering_oeste_5345.pdf"
+      "archivo": "catering_oeste_5345.pdf",
+      "importe": "0.02"
     }
   ],
   "ajustes": [
