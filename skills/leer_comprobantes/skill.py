@@ -47,7 +47,7 @@ def leer_archivo(ruta: Path) -> list[Comprobante]:
 def clasificar(comprobantes: list[Comprobante]):
     vistos = {}
     # Ante un duplicado se conserva la versión con texto, más confiable que el OCR.
-    for c in sorted(comprobantes, key=lambda c: (c.metodo == "ocr", c.archivo)):
+    for c in sorted(comprobantes, key=lambda c: (c.metodo == "ocr", c.archivo.lower())):
         if c.estado == Estado.ILEGIBLE:
             continue
         if c.cuit_receptor != config.CUIT_EMPRESA:
@@ -70,8 +70,9 @@ def clasificar(comprobantes: list[Comprobante]):
 
 
 def ejecutar(contexto) -> Resultado:
-    archivos = sorted(p for p in contexto["carpeta_facturas"].iterdir()
-                      if p.suffix.lower() in IMAGENES | {".pdf"})
+    # Orden explícito: Windows y Linux no ordenan igual las mayúsculas.
+    archivos = sorted((p for p in contexto["carpeta_facturas"].iterdir()
+                       if p.suffix.lower() in IMAGENES | {".pdf"}), key=lambda p: p.name.lower())
     comprobantes = [c for a in archivos for c in leer_archivo(a)]
     clasificar(comprobantes)
     (config.SALIDA / "comprobantes.json").write_text(
